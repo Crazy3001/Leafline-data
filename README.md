@@ -16,6 +16,7 @@ this repo is the fallback and fills in what OSMS does not publish.
 | `merged/v1/` | OSMS's v1 files with `client/full/` laid over them, in OSMS's format. A plain copy of OSMS whenever OSMS has caught up with the client; Leafline uses it only when its `meta.json` is newer than OSMS's | OSMS Data Explorer (CC BY 4.0) and the game client |
 | `client/maps.json` | Per map: size, walkable floor length, platforms, platforms monsters spawn on, spawn points, ropes, ladders | Extracted from the game client |
 | `drops/signature.json` | The etc items each monster drops (presence, no rates), each with its sources | Game client item text, [StrategyWiki](https://strategywiki.org/wiki/MapleStory/Drops_(Victoria_Island)) (CC BY-SA 4.0), and player reports (`sources/player_reported_drops.json`, the only source for shared drops like Leather and ores) |
+| `prints/items.json` | Per item, a coarse colour print of its picture: an 8×8 grid of average colours, 192 bytes, too coarse to show the picture. Leafline compares inventory slots against these to download only the few pictures a slot can be | Built from OSMS Data Explorer's item pictures |
 | `sources/` | Snapshots of outside sources the lists are built from | As named in each file |
 
 Everything is keyed by the ids OSMS uses, so it joins directly onto OSMS's files.
@@ -40,6 +41,14 @@ python tools/build_merged.py     # rebuild merged/v1/ from osms/ and client/full
 python tools/build_drops.py      # rebuild drops/signature.json from osms/ and sources/
 ```
 
+`prints/items.json` is built by Leafline's `buildprints` example (the print has to match Leafline's
+own code exactly), from `merged/v1/items.json`. It downloads only pictures it hasn't kept before,
+about three a second, so a rebuild after new items fetches just those:
+
+```bash
+cargo run --release -p leafline-capture --example buildprints -- ../Leafline-data/merged/v1 <picture cache> ../Leafline-data/prints/items.json --download
+```
+
 `tools/wz.py` is a small read-only reader for the client's split PKG1 `.wz` files. It reads directories
 and property trees only; image and sound data are skipped, never decoded.
 
@@ -48,6 +57,9 @@ and property trees only; image and sound data are skipped, never decoded.
 Everything under `osms/`, copied without changes, in the form OSMS asks for:
 
 > Data from OSMS Data Explorer (https://osmsdataexplorer.com), CC BY 4.0
+
+`prints/items.json` is derived from OSMS Data Explorer's item pictures (https://osmsdataexplorer.com).
+The pictures themselves are not in this repo.
 
 `drops/signature.json` is CC BY-SA 4.0 and includes data from StrategyWiki contributors
 (https://strategywiki.org/wiki/MapleStory/Drops_(Victoria_Island)), CC BY-SA 4.0. Anything that shows

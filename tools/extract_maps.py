@@ -62,7 +62,13 @@ def layout(img: dict) -> dict:
     ropes = [v for v in (img.get("ladderRope") or {}).values() if isinstance(v, dict)]
     # Only portals that lead somewhere; start points and script triggers have no target map.
     portals = [v for v in (img.get("portal") or {}).values() if isinstance(v, dict) and v.get("tm", NO_MAP) != NO_MAP]
+    # The minimap picture's frame in game pixels: the dot on it is at (x - left) / width across.
+    mm = img.get("miniMap") or {}
+    minimap = None
+    if all(isinstance(mm.get(k), int) for k in ("width", "height", "centerX", "centerY")):
+        minimap = {"left": -mm["centerX"], "top": -mm["centerY"], "width": mm["width"], "height": mm["height"]}
     return {
+        "minimap": minimap,
         "width": width,
         "height": height,
         "walkable": walkable,
@@ -109,7 +115,7 @@ def main() -> int:
     missing = sorted(set(osms) - set(maps))
     out = [{"id": mid, **m} for mid, m in sorted(maps.items())]
     about = ("Map layout numbers from the MapleStory Classic client, keyed by the map id OSMS uses. width and "
-             "height are the map's camera bounds in pixels; walkable is the summed horizontal length of every "
+             "height are the map's camera bounds in pixels; minimap is the frame the minimap picture covers, in the same pixels (null when the map has no minimap); walkable is the summed horizontal length of every "
              "floor; platforms counts connected floor pieces; spawn_platforms how many of them monsters spawn on. "
              "Game data is Nexon's.")
     write(ROOT / "client" / "maps.json", {"schema": 1, "about": about, "source": {"files": files}, "maps": out})

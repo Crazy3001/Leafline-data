@@ -1,15 +1,21 @@
 {
  "schema": 1,
- "about": "Map layout numbers from the MapleStory Classic client, keyed by the map id OSMS uses. width and height are the map's camera bounds in pixels; walkable is the summed horizontal length of every floor; platforms counts connected floor pieces; spawn_platforms how many of them monsters spawn on. Game data is Nexon's.",
+ "about": "Map layout numbers from the MapleStory Classic client, keyed by the map id OSMS uses. width and height are the map's camera bounds in pixels; minimap is the frame the minimap picture covers, in the same pixels (null when the map has no minimap); walkable is the summed horizontal length of every floor; platforms counts connected floor pieces; spawn_platforms how many of them monsters spawn on. Game data is Nexon's.",
  "source": {
   "files": {
-   "Map/Map/Map0/Map0_000.wz": "4681f54813c926298f4783831681a56384475327ecd4f59a4fed9a006713b186",
+   "Map/Map/Map0/Map0_000.wz": "c82556608a0e565a7eb27aceae554be52edb874a3f15282458715b9c52e052b3",
    "Map/Map/Map9/Map9_000.wz": "ef8194a80d23c2b522b242096f71063597b2d54b73bb2f918850aad83a745833"
   }
  },
  "maps": [
   {
    "id": 1,
+   "minimap": {
+    "left": -254,
+    "top": -310,
+    "width": 1498,
+    "height": 985
+   },
    "width": 1498,
    "height": 985,
    "walkable": 2327,
@@ -21,6 +27,12 @@
   },
   {
    "id": 10,
+   "minimap": {
+    "left": -479,
+    "top": -295,
+    "width": 1408,
+    "height": 760
+   },
    "width": 1408,
    "height": 760,
    "walkable": 1686,
@@ -32,6 +44,12 @@
   },
   {
    "id": 20,
+   "minimap": {
+    "left": -299,
+    "top": -445,
+    "width": 1498,
+    "height": 850
+   },
    "width": 1498,
    "height": 850,
    "walkable": 1854,
@@ -43,6 +61,12 @@
   },
   {
    "id": 21,
+   "minimap": {
+    "left": -749,
+    "top": -477,
+    "width": 1408,
+    "height": 942
+   },
    "width": 1408,
    "height": 942,
    "walkable": 2608,
@@ -54,6 +78,12 @@
   },
   {
    "id": 30,
+   "minimap": {
+    "left": -299,
+    "top": -1285,
+    "width": 1858,
+    "height": 1690
+   },
    "width": 1858,
    "height": 1690,
    "walkable": 5811,
@@ -65,6 +95,12 @@
   },
   {
    "id": 40,
+   "minimap": {
+    "left": -299,
+    "top": -1165,
+    "width": 3208,
+    "height": 1750
+   },
    "width": 3208,
    "height": 1750,
    "walkable": 10080,
@@ -76,6 +112,12 @@
   },
   {
    "id": 41,
+   "minimap": {
+    "left": -299,
+    "top": -1525,
+    "width": 3208,
+    "height": 2110
+   },
    "width": 3208,
    "height": 2110,
    "walkable": 13170,
@@ -87,6 +129,12 @@
   },
   {
    "id": 42,
+   "minimap": {
+    "left": -299,
+    "top": -1045,
+    "width": 3208,
+    "height": 1630
+   },
    "width": 3208,
    "height": 1630,
    "walkable": 9294,
@@ -98,6 +146,12 @@
   },
   {
    "id": 50,
+   "minimap": {
+    "left": -614,
+    "top": -535,
+    "width": 3838,
+    "height": 1090
+   },
    "width": 3838,
    "height": 1090,
    "walkable": 7770,
@@ -109,6 +163,12 @@
   },
   {
    "id": 60,
+   "minimap": {
+    "left": -652,
+    "top": -1505,
+    "width": 4724,
+    "height": 2222
+   },
    "width": 4724,
    "height": 2222,
    "walkable": 10996,
@@ -120,6 +180,7 @@
   },
   {
    "id": 61,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -131,6 +192,12 @@
   },
   {
    "id": 1000,
+   "minimap": {
+    "left": -479,
+    "top": -1405,
+    "width": 3928,
+    "height": 2050
+   },
    "width": 3928,
    "height": 2050,
    "walkable": 15458,
@@ -142,6 +209,12 @@
   },
   {
    "id": 1001,
+   "minimap": {
+    "left": -614,
+    "top": -895,
+    "width": 2038,
+    "height": 1690
+   },
    "width": 2038,
    "height": 1690,
    "walkable": 9036,
@@ -153,6 +226,12 @@
   },
   {
    "id": 1002,
+   "minimap": {
+    "left": -389,
+    "top": -1285,
+    "width": 2128,
+    "height": 1690
+   },
    "width": 2128,
    "height": 1690,
    "walkable": 5574,
@@ -164,6 +243,12 @@
   },
   {
    "id": 1003,
+   "minimap": {
+    "left": 1051,
+    "top": -715,
+    "width": 1858,
+    "height": 1420
+   },
    "width": 1858,
    "height": 1420,
    "walkable": 5760,
@@ -175,6 +260,12 @@
   },
   {
    "id": 1004,
+   "minimap": {
+    "left": 781,
+    "top": -805,
+    "width": 2128,
+    "height": 1510
+   },
    "width": 2128,
    "height": 1510,
    "walkable": 7386,
@@ -186,6 +277,12 @@
   },
   {
    "id": 1005,
+   "minimap": {
+    "left": -749,
+    "top": -1765,
+    "width": 1948,
+    "height": 2170
+   },
    "width": 1948,
    "height": 2170,
    "walkable": 9879,
@@ -197,6 +294,12 @@
   },
   {
    "id": 1006,
+   "minimap": {
+    "left": -1109,
+    "top": -2485,
+    "width": 2128,
+    "height": 1930
+   },
    "width": 2128,
    "height": 1930,
    "walkable": 8172,
@@ -208,6 +311,12 @@
   },
   {
    "id": 1010,
+   "minimap": {
+    "left": -388,
+    "top": -588,
+    "width": 3656,
+    "height": 1052
+   },
    "width": 3656,
    "height": 1052,
    "walkable": 5457,
@@ -219,6 +328,7 @@
   },
   {
    "id": 1011,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -230,6 +340,12 @@
   },
   {
    "id": 1012,
+   "minimap": {
+    "left": -839,
+    "top": -477,
+    "width": 1498,
+    "height": 942
+   },
    "width": 1498,
    "height": 942,
    "walkable": 2848,
@@ -241,6 +357,7 @@
   },
   {
    "id": 1013,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 4294,
@@ -252,6 +369,12 @@
   },
   {
    "id": 1014,
+   "minimap": {
+    "left": -1019,
+    "top": -985,
+    "width": 1858,
+    "height": 1750
+   },
    "width": 1858,
    "height": 1750,
    "walkable": 7290,
@@ -263,6 +386,12 @@
   },
   {
    "id": 1020,
+   "minimap": {
+    "left": -479,
+    "top": -1105,
+    "width": 2668,
+    "height": 1510
+   },
    "width": 2668,
    "height": 1510,
    "walkable": 9411,
@@ -274,6 +403,12 @@
   },
   {
    "id": 1021,
+   "minimap": {
+    "left": -389,
+    "top": -685,
+    "width": 2938,
+    "height": 1150
+   },
    "width": 2938,
    "height": 1150,
    "walkable": 5814,
@@ -285,6 +420,12 @@
   },
   {
    "id": 10000000,
+   "minimap": {
+    "left": -832,
+    "top": -1191,
+    "width": 6614,
+    "height": 2028
+   },
    "width": 6614,
    "height": 2028,
    "walkable": 25868,
@@ -296,6 +437,7 @@
   },
   {
    "id": 10000001,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -307,6 +449,7 @@
   },
   {
    "id": 10000002,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 3372,
@@ -318,6 +461,7 @@
   },
   {
    "id": 10000003,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -329,6 +473,12 @@
   },
   {
    "id": 10000010,
+   "minimap": {
+    "left": -659,
+    "top": -73,
+    "width": 3298,
+    "height": 1018
+   },
    "width": 3298,
    "height": 1018,
    "walkable": 6120,
@@ -340,6 +490,12 @@
   },
   {
    "id": 10000011,
+   "minimap": {
+    "left": -389,
+    "top": -1585,
+    "width": 2758,
+    "height": 2050
+   },
    "width": 2758,
    "height": 2050,
    "walkable": 10818,
@@ -351,6 +507,12 @@
   },
   {
    "id": 10000012,
+   "minimap": {
+    "left": -479,
+    "top": -1387,
+    "width": 1948,
+    "height": 2152
+   },
    "width": 1948,
    "height": 2152,
    "walkable": 9795,
@@ -362,6 +524,12 @@
   },
   {
    "id": 10000013,
+   "minimap": {
+    "left": -479,
+    "top": -715,
+    "width": 1588,
+    "height": 1420
+   },
    "width": 1588,
    "height": 1420,
    "walkable": 4440,
@@ -373,6 +541,12 @@
   },
   {
    "id": 10000020,
+   "minimap": {
+    "left": -1739,
+    "top": -1915,
+    "width": 5098,
+    "height": 2500
+   },
    "width": 5098,
    "height": 2500,
    "walkable": 29166,
@@ -384,6 +558,12 @@
   },
   {
    "id": 10000021,
+   "minimap": {
+    "left": -1739,
+    "top": -745,
+    "width": 3388,
+    "height": 1330
+   },
    "width": 3388,
    "height": 1330,
    "walkable": 5934,
@@ -395,6 +575,12 @@
   },
   {
    "id": 10000022,
+   "minimap": {
+    "left": -1829,
+    "top": -1045,
+    "width": 3838,
+    "height": 1570
+   },
    "width": 3838,
    "height": 1570,
    "walkable": 7556,
@@ -406,6 +592,12 @@
   },
   {
    "id": 10001000,
+   "minimap": {
+    "left": -568,
+    "top": -545,
+    "width": 6896,
+    "height": 1189
+   },
    "width": 6896,
    "height": 1189,
    "walkable": 14070,
@@ -417,6 +609,12 @@
   },
   {
    "id": 10001001,
+   "minimap": {
+    "left": -568,
+    "top": -486,
+    "width": 1406,
+    "height": 950
+   },
    "width": 1406,
    "height": 950,
    "walkable": 2708,
@@ -428,6 +626,12 @@
   },
   {
    "id": 10001002,
+   "minimap": {
+    "left": -1199,
+    "top": -835,
+    "width": 1768,
+    "height": 1240
+   },
    "width": 1768,
    "height": 1240,
    "walkable": 4788,
@@ -439,6 +643,12 @@
   },
   {
    "id": 10001003,
+   "minimap": {
+    "left": -209,
+    "top": -685,
+    "width": 3928,
+    "height": 850
+   },
    "width": 3928,
    "height": 850,
    "walkable": 4452,
@@ -450,6 +660,12 @@
   },
   {
    "id": 10001004,
+   "minimap": {
+    "left": 1591,
+    "top": -1705,
+    "width": 1588,
+    "height": 1870
+   },
    "width": 1588,
    "height": 1870,
    "walkable": 5202,
@@ -461,6 +677,12 @@
   },
   {
    "id": 10001005,
+   "minimap": {
+    "left": -1469,
+    "top": -805,
+    "width": 1408,
+    "height": 1210
+   },
    "width": 1408,
    "height": 1210,
    "walkable": 2832,
@@ -472,6 +694,12 @@
   },
   {
    "id": 10001006,
+   "minimap": {
+    "left": -1559,
+    "top": -805,
+    "width": 1408,
+    "height": 1210
+   },
    "width": 1408,
    "height": 1210,
    "walkable": 2244,
@@ -483,6 +711,12 @@
   },
   {
    "id": 10001007,
+   "minimap": {
+    "left": -667,
+    "top": -509,
+    "width": 1346,
+    "height": 905
+   },
    "width": 1346,
    "height": 905,
    "walkable": 4633,
@@ -494,6 +728,12 @@
   },
   {
    "id": 10001008,
+   "minimap": {
+    "left": -749,
+    "top": -477,
+    "width": 1408,
+    "height": 942
+   },
    "width": 1408,
    "height": 942,
    "walkable": 2710,
@@ -505,6 +745,12 @@
   },
   {
    "id": 10001010,
+   "minimap": {
+    "left": -479,
+    "top": -1465,
+    "width": 2218,
+    "height": 1870
+   },
    "width": 2218,
    "height": 1870,
    "walkable": 9103,
@@ -516,6 +762,12 @@
   },
   {
    "id": 10001011,
+   "minimap": {
+    "left": -299,
+    "top": -1405,
+    "width": 1768,
+    "height": 1570
+   },
    "width": 1768,
    "height": 1570,
    "walkable": 8734,
@@ -527,6 +779,12 @@
   },
   {
    "id": 10001012,
+   "minimap": {
+    "left": -299,
+    "top": -1405,
+    "width": 1768,
+    "height": 1570
+   },
    "width": 1768,
    "height": 1570,
    "walkable": 8734,
@@ -538,6 +796,12 @@
   },
   {
    "id": 10001020,
+   "minimap": {
+    "left": -3269,
+    "top": -1687,
+    "width": 3658,
+    "height": 2092
+   },
    "width": 3658,
    "height": 2092,
    "walkable": 13311,
@@ -549,6 +813,12 @@
   },
   {
    "id": 10001021,
+   "minimap": {
+    "left": -1019,
+    "top": 95,
+    "width": 2488,
+    "height": 1210
+   },
    "width": 2488,
    "height": 1210,
    "walkable": 4878,
@@ -560,6 +830,12 @@
   },
   {
    "id": 10001030,
+   "minimap": {
+    "left": -2459,
+    "top": -1705,
+    "width": 4198,
+    "height": 1930
+   },
    "width": 4198,
    "height": 1930,
    "walkable": 12582,
@@ -571,6 +847,12 @@
   },
   {
    "id": 10001040,
+   "minimap": {
+    "left": -568,
+    "top": -536,
+    "width": 5726,
+    "height": 940
+   },
    "width": 5726,
    "height": 940,
    "walkable": 9747,
@@ -582,6 +864,7 @@
   },
   {
    "id": 10001041,
+   "minimap": null,
    "width": 800,
    "height": 915,
    "walkable": 3984,
@@ -593,6 +876,7 @@
   },
   {
    "id": 10001042,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 4294,
@@ -604,6 +888,7 @@
   },
   {
    "id": 10001043,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2120,
@@ -615,6 +900,7 @@
   },
   {
    "id": 10001044,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2193,
@@ -626,6 +912,7 @@
   },
   {
    "id": 10001045,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2605,
@@ -637,6 +924,12 @@
   },
   {
    "id": 10001050,
+   "minimap": {
+    "left": -118,
+    "top": -56,
+    "width": 4826,
+    "height": 940
+   },
    "width": 4826,
    "height": 940,
    "walkable": 8443,
@@ -648,6 +941,7 @@
   },
   {
    "id": 10001051,
+   "minimap": null,
    "width": 800,
    "height": 735,
    "walkable": 3121,
@@ -659,6 +953,12 @@
   },
   {
    "id": 10001052,
+   "minimap": {
+    "left": -2278,
+    "top": -2025,
+    "width": 3746,
+    "height": 2489
+   },
    "width": 3746,
    "height": 2489,
    "walkable": 14378,
@@ -670,6 +970,12 @@
   },
   {
    "id": 10001060,
+   "minimap": {
+    "left": -659,
+    "top": -955,
+    "width": 2668,
+    "height": 1600
+   },
    "width": 2668,
    "height": 1600,
    "walkable": 9015,
@@ -681,6 +987,12 @@
   },
   {
    "id": 10001070,
+   "minimap": {
+    "left": -749,
+    "top": -355,
+    "width": 2308,
+    "height": 820
+   },
    "width": 2308,
    "height": 820,
    "walkable": 3666,
@@ -692,6 +1004,12 @@
   },
   {
    "id": 10001080,
+   "minimap": {
+    "left": -4529,
+    "top": -1825,
+    "width": 4648,
+    "height": 2290
+   },
    "width": 4648,
    "height": 2290,
    "walkable": 19116,
@@ -703,6 +1021,12 @@
   },
   {
    "id": 10001081,
+   "minimap": {
+    "left": -5159,
+    "top": -1945,
+    "width": 2938,
+    "height": 1030
+   },
    "width": 2938,
    "height": 1030,
    "walkable": 4644,
@@ -714,6 +1038,12 @@
   },
   {
    "id": 10001082,
+   "minimap": {
+    "left": -1559,
+    "top": -1237,
+    "width": 3658,
+    "height": 1642
+   },
    "width": 3658,
    "height": 1642,
    "walkable": 14099,
@@ -725,6 +1055,12 @@
   },
   {
    "id": 10001090,
+   "minimap": {
+    "left": -389,
+    "top": -1225,
+    "width": 3388,
+    "height": 1810
+   },
    "width": 3388,
    "height": 1810,
    "walkable": 12264,
@@ -736,6 +1072,12 @@
   },
   {
    "id": 10001100,
+   "minimap": {
+    "left": -344,
+    "top": -895,
+    "width": 3748,
+    "height": 1570
+   },
    "width": 3748,
    "height": 1570,
    "walkable": 9894,
@@ -747,6 +1089,12 @@
   },
   {
    "id": 10001101,
+   "minimap": {
+    "left": -659,
+    "top": -1039,
+    "width": 1408,
+    "height": 1744
+   },
    "width": 1408,
    "height": 1744,
    "walkable": 3721,
@@ -758,6 +1106,12 @@
   },
   {
    "id": 10001102,
+   "minimap": {
+    "left": -524,
+    "top": -747,
+    "width": 1498,
+    "height": 1242
+   },
    "width": 1498,
    "height": 1242,
    "walkable": 5156,
@@ -769,6 +1123,12 @@
   },
   {
    "id": 10001103,
+   "minimap": {
+    "left": -344,
+    "top": -588,
+    "width": 1588,
+    "height": 1083
+   },
    "width": 1588,
    "height": 1083,
    "walkable": 4374,
@@ -780,6 +1140,12 @@
   },
   {
    "id": 10001104,
+   "minimap": {
+    "left": -344,
+    "top": -613,
+    "width": 1498,
+    "height": 1108
+   },
    "width": 1498,
    "height": 1108,
    "walkable": 4078,
@@ -791,6 +1157,12 @@
   },
   {
    "id": 10001105,
+   "minimap": {
+    "left": -164,
+    "top": -717,
+    "width": 1768,
+    "height": 1092
+   },
    "width": 1768,
    "height": 1092,
    "walkable": 4988,
@@ -802,6 +1174,12 @@
   },
   {
    "id": 10001106,
+   "minimap": {
+    "left": -254,
+    "top": -590,
+    "width": 1408,
+    "height": 965
+   },
    "width": 1408,
    "height": 965,
    "walkable": 3708,
@@ -813,6 +1191,12 @@
   },
   {
    "id": 10002000,
+   "minimap": {
+    "left": -1214,
+    "top": -4547,
+    "width": 2744,
+    "height": 5101
+   },
    "width": 2744,
    "height": 5101,
    "walkable": 33096,
@@ -824,6 +1208,7 @@
   },
   {
    "id": 10002001,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -835,6 +1220,7 @@
   },
   {
    "id": 10002002,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 3372,
@@ -846,6 +1232,7 @@
   },
   {
    "id": 10002003,
+   "minimap": null,
    "width": 800,
    "height": 820,
    "walkable": 2226,
@@ -857,6 +1244,12 @@
   },
   {
    "id": 10002004,
+   "minimap": {
+    "left": -536,
+    "top": -899,
+    "width": 1096,
+    "height": 1478
+   },
    "width": 1096,
    "height": 1478,
    "walkable": 3043,
@@ -868,6 +1261,7 @@
   },
   {
    "id": 10002005,
+   "minimap": null,
    "width": 678,
    "height": 952,
    "walkable": 2135,
@@ -879,6 +1273,12 @@
   },
   {
    "id": 10002010,
+   "minimap": {
+    "left": -1760,
+    "top": -150,
+    "width": 1651,
+    "height": 2426
+   },
    "width": 1651,
    "height": 2426,
    "walkable": 12346,
@@ -890,6 +1290,12 @@
   },
   {
    "id": 10002020,
+   "minimap": {
+    "left": -568,
+    "top": -1961,
+    "width": 2026,
+    "height": 3209
+   },
    "width": 2026,
    "height": 3209,
    "walkable": 13835,
@@ -901,6 +1307,12 @@
   },
   {
    "id": 10002021,
+   "minimap": {
+    "left": -378,
+    "top": -1961,
+    "width": 1746,
+    "height": 2429
+   },
    "width": 1746,
    "height": 2429,
    "walkable": 9336,
@@ -912,6 +1324,12 @@
   },
   {
    "id": 10002022,
+   "minimap": {
+    "left": -580,
+    "top": -2189,
+    "width": 1166,
+    "height": 3058
+   },
    "width": 800,
    "height": 2490,
    "walkable": 6799,
@@ -923,6 +1341,12 @@
   },
   {
    "id": 10002023,
+   "minimap": {
+    "left": -378,
+    "top": -1766,
+    "width": 1746,
+    "height": 2294
+   },
    "width": 1746,
    "height": 2294,
    "walkable": 8320,
@@ -934,6 +1358,12 @@
   },
   {
    "id": 10002024,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2490,
    "walkable": 7366,
@@ -945,6 +1375,12 @@
   },
   {
    "id": 10002025,
+   "minimap": {
+    "left": -378,
+    "top": -1756,
+    "width": 1746,
+    "height": 2284
+   },
    "width": 1746,
    "height": 2284,
    "walkable": 8789,
@@ -956,6 +1392,12 @@
   },
   {
    "id": 10002026,
+   "minimap": {
+    "left": -378,
+    "top": -1756,
+    "width": 1746,
+    "height": 2284
+   },
    "width": 1746,
    "height": 2284,
    "walkable": 10179,
@@ -967,6 +1409,12 @@
   },
   {
    "id": 10002027,
+   "minimap": {
+    "left": -198,
+    "top": -1762,
+    "width": 1476,
+    "height": 2170
+   },
    "width": 1476,
    "height": 2170,
    "walkable": 8298,
@@ -978,6 +1426,12 @@
   },
   {
    "id": 10002030,
+   "minimap": {
+    "left": -2003,
+    "top": -544,
+    "width": 3323,
+    "height": 2834
+   },
    "width": 3323,
    "height": 2834,
    "walkable": 23492,
@@ -989,6 +1443,12 @@
   },
   {
    "id": 10002031,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2036,
    "walkable": 5999,
@@ -1000,6 +1460,12 @@
   },
   {
    "id": 10002032,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2390,
    "walkable": 5992,
@@ -1011,6 +1477,12 @@
   },
   {
    "id": 10002033,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2250,
    "walkable": 5344,
@@ -1022,6 +1494,12 @@
   },
   {
    "id": 10002034,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2190,
    "walkable": 5318,
@@ -1033,6 +1511,12 @@
   },
   {
    "id": 10002040,
+   "minimap": {
+    "left": -828,
+    "top": -3385,
+    "width": 1476,
+    "height": 4573
+   },
    "width": 1476,
    "height": 4573,
    "walkable": 8225,
@@ -1044,6 +1528,12 @@
   },
   {
    "id": 10002041,
+   "minimap": {
+    "left": -828,
+    "top": -4300,
+    "width": 1386,
+    "height": 4888
+   },
    "width": 1386,
    "height": 4888,
    "walkable": 12847,
@@ -1055,6 +1545,12 @@
   },
   {
    "id": 10002042,
+   "minimap": {
+    "left": -828,
+    "top": -2772,
+    "width": 1656,
+    "height": 3120
+   },
    "width": 1656,
    "height": 3120,
    "walkable": 8863,
@@ -1066,6 +1562,12 @@
   },
   {
    "id": 10002043,
+   "minimap": {
+    "left": -648,
+    "top": -1882,
+    "width": 1926,
+    "height": 2290
+   },
    "width": 1926,
    "height": 2290,
    "walkable": 7917,
@@ -1077,6 +1579,12 @@
   },
   {
    "id": 10002044,
+   "minimap": {
+    "left": -828,
+    "top": -3982,
+    "width": 1386,
+    "height": 4510
+   },
    "width": 1386,
    "height": 4510,
    "walkable": 8411,
@@ -1088,6 +1596,12 @@
   },
   {
    "id": 10002050,
+   "minimap": {
+    "left": -1811,
+    "top": 247,
+    "width": 1881,
+    "height": 2102
+   },
    "width": 1881,
    "height": 2102,
    "walkable": 11771,
@@ -1099,6 +1613,12 @@
   },
   {
    "id": 10002060,
+   "minimap": {
+    "left": -1760,
+    "top": 370,
+    "width": 1816,
+    "height": 1906
+   },
    "width": 1816,
    "height": 1906,
    "walkable": 7511,
@@ -1110,6 +1630,12 @@
   },
   {
    "id": 10002061,
+   "minimap": {
+    "left": -1663,
+    "top": -342,
+    "width": 1587,
+    "height": 2675
+   },
    "width": 1587,
    "height": 2675,
    "walkable": 10499,
@@ -1121,6 +1647,12 @@
   },
   {
    "id": 10002062,
+   "minimap": {
+    "left": -1663,
+    "top": 59,
+    "width": 1587,
+    "height": 2274
+   },
    "width": 1587,
    "height": 2274,
    "walkable": 8714,
@@ -1132,6 +1664,12 @@
   },
   {
    "id": 10002070,
+   "minimap": {
+    "left": -1071,
+    "top": -4483,
+    "width": 2081,
+    "height": 6857
+   },
    "width": 2081,
    "height": 6857,
    "walkable": 28238,
@@ -1143,6 +1681,12 @@
   },
   {
    "id": 10002071,
+   "minimap": {
+    "left": -496,
+    "top": -2849,
+    "width": 1082,
+    "height": 4498
+   },
    "width": 1070,
    "height": 4140,
    "walkable": 11374,
@@ -1154,6 +1698,12 @@
   },
   {
    "id": 10002072,
+   "minimap": {
+    "left": -496,
+    "top": -2849,
+    "width": 1082,
+    "height": 3538
+   },
    "width": 800,
    "height": 2660,
    "walkable": 7496,
@@ -1165,6 +1715,12 @@
   },
   {
    "id": 10002073,
+   "minimap": {
+    "left": -496,
+    "top": -2249,
+    "width": 1082,
+    "height": 2938
+   },
    "width": 770,
    "height": 2530,
    "walkable": 6821,
@@ -1176,6 +1732,12 @@
   },
   {
    "id": 10002074,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2390,
    "walkable": 7852,
@@ -1187,6 +1749,12 @@
   },
   {
    "id": 10002075,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2250,
    "walkable": 6235,
@@ -1198,6 +1766,12 @@
   },
   {
    "id": 10002076,
+   "minimap": {
+    "left": -496,
+    "top": -2249,
+    "width": 1082,
+    "height": 2938
+   },
    "width": 770,
    "height": 2670,
    "walkable": 6045,
@@ -1209,6 +1783,12 @@
   },
   {
    "id": 10002080,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 1960,
    "walkable": 3710,
@@ -1220,6 +1800,12 @@
   },
   {
    "id": 10002081,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 1070,
    "height": 2700,
    "walkable": 4240,
@@ -1231,6 +1817,12 @@
   },
   {
    "id": 10002082,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 1070,
    "height": 2520,
    "walkable": 3710,
@@ -1242,6 +1834,12 @@
   },
   {
    "id": 10002083,
+   "minimap": {
+    "left": -496,
+    "top": -2189,
+    "width": 1082,
+    "height": 2878
+   },
    "width": 800,
    "height": 2180,
    "walkable": 3229,
@@ -1253,6 +1851,12 @@
   },
   {
    "id": 10002090,
+   "minimap": {
+    "left": -430,
+    "top": -497,
+    "width": 2115,
+    "height": 843
+   },
    "width": 2315,
    "height": 767,
    "walkable": 2993,
@@ -1264,6 +1868,12 @@
   },
   {
    "id": 10002091,
+   "minimap": {
+    "left": 1164,
+    "top": -708,
+    "width": 1545,
+    "height": 1269
+   },
    "width": 1600,
    "height": 1450,
    "walkable": 4486,
@@ -1275,6 +1885,12 @@
   },
   {
    "id": 10003000,
+   "minimap": {
+    "left": -2500,
+    "top": -1443,
+    "width": 5180,
+    "height": 2119
+   },
    "width": 5180,
    "height": 2119,
    "walkable": 34804,
@@ -1286,6 +1902,7 @@
   },
   {
    "id": 10003001,
+   "minimap": null,
    "width": 800,
    "height": 670,
    "walkable": 3092,
@@ -1297,6 +1914,7 @@
   },
   {
    "id": 10003002,
+   "minimap": null,
    "width": 800,
    "height": 650,
    "walkable": 2937,
@@ -1308,6 +1926,7 @@
   },
   {
    "id": 10003003,
+   "minimap": null,
    "width": 800,
    "height": 960,
    "walkable": 3365,
@@ -1319,6 +1938,7 @@
   },
   {
    "id": 10003004,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2376,
@@ -1330,6 +1950,7 @@
   },
   {
    "id": 10003005,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2671,
@@ -1341,6 +1962,7 @@
   },
   {
    "id": 10003006,
+   "minimap": null,
    "width": 800,
    "height": 790,
    "walkable": 3956,
@@ -1352,6 +1974,12 @@
   },
   {
    "id": 10003007,
+   "minimap": {
+    "left": -720,
+    "top": -686,
+    "width": 1360,
+    "height": 1093
+   },
    "width": 1360,
    "height": 1093,
    "walkable": 5827,
@@ -1363,6 +1991,12 @@
   },
   {
    "id": 10003008,
+   "minimap": {
+    "left": -655,
+    "top": -761,
+    "width": 1400,
+    "height": 1061
+   },
    "width": 1400,
    "height": 1061,
    "walkable": 3842,
@@ -1374,6 +2008,12 @@
   },
   {
    "id": 10003010,
+   "minimap": {
+    "left": -2860,
+    "top": -234,
+    "width": 4550,
+    "height": 2050
+   },
    "width": 4550,
    "height": 2050,
    "walkable": 21144,
@@ -1385,6 +2025,12 @@
   },
   {
    "id": 10003011,
+   "minimap": {
+    "left": -2050,
+    "top": -455,
+    "width": 1400,
+    "height": 1431
+   },
    "width": 1400,
    "height": 1431,
    "walkable": 4994,
@@ -1396,6 +2042,12 @@
   },
   {
    "id": 10003020,
+   "minimap": {
+    "left": 2221,
+    "top": -1080,
+    "width": 3028,
+    "height": 2025
+   },
    "width": 3028,
    "height": 2025,
    "walkable": 11727,
@@ -1407,6 +2059,12 @@
   },
   {
    "id": 10003030,
+   "minimap": {
+    "left": 2131,
+    "top": -836,
+    "width": 2578,
+    "height": 1781
+   },
    "width": 2578,
    "height": 1781,
    "walkable": 8109,
@@ -1418,6 +2076,12 @@
   },
   {
    "id": 10003040,
+   "minimap": {
+    "left": 1321,
+    "top": -1345,
+    "width": 3568,
+    "height": 2290
+   },
    "width": 3568,
    "height": 2290,
    "walkable": 13656,
@@ -1429,6 +2093,12 @@
   },
   {
    "id": 10003050,
+   "minimap": {
+    "left": -434,
+    "top": -1435,
+    "width": 3028,
+    "height": 1870
+   },
    "width": 3028,
    "height": 1870,
    "walkable": 10518,
@@ -1440,6 +2110,12 @@
   },
   {
    "id": 10003051,
+   "minimap": {
+    "left": 16,
+    "top": -1435,
+    "width": 2308,
+    "height": 1990
+   },
    "width": 2308,
    "height": 1990,
    "walkable": 8280,
@@ -1451,6 +2127,12 @@
   },
   {
    "id": 10003052,
+   "minimap": {
+    "left": 16,
+    "top": -1435,
+    "width": 2578,
+    "height": 1990
+   },
    "width": 2578,
    "height": 1990,
    "walkable": 8886,
@@ -1462,6 +2144,7 @@
   },
   {
    "id": 10003060,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2934,
@@ -1473,6 +2156,12 @@
   },
   {
    "id": 10003061,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4270,
+    "height": 1060
+   },
    "width": 4050,
    "height": 1330,
    "walkable": 18537,
@@ -1484,6 +2173,12 @@
   },
   {
    "id": 10003062,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 2200,
+    "height": 1840
+   },
    "width": 1980,
    "height": 2230,
    "walkable": 13560,
@@ -1495,6 +2190,12 @@
   },
   {
    "id": 10003063,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4270,
+    "height": 1060
+   },
    "width": 4050,
    "height": 1330,
    "walkable": 19195,
@@ -1506,6 +2207,12 @@
   },
   {
    "id": 10003064,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4090,
+    "height": 1060
+   },
    "width": 3870,
    "height": 1330,
    "walkable": 17598,
@@ -1517,6 +2224,12 @@
   },
   {
    "id": 10003065,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4090,
+    "height": 1060
+   },
    "width": 3870,
    "height": 1330,
    "walkable": 18382,
@@ -1528,6 +2241,12 @@
   },
   {
    "id": 10003066,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4270,
+    "height": 1060
+   },
    "width": 4050,
    "height": 1330,
    "walkable": 18621,
@@ -1539,6 +2258,12 @@
   },
   {
    "id": 10003067,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4090,
+    "height": 1060
+   },
    "width": 3870,
    "height": 1330,
    "walkable": 17920,
@@ -1550,6 +2275,12 @@
   },
   {
    "id": 10003068,
+   "minimap": {
+    "left": -694,
+    "top": -464,
+    "width": 4090,
+    "height": 1060
+   },
    "width": 3870,
    "height": 1330,
    "walkable": 18010,
@@ -1561,6 +2292,12 @@
   },
   {
    "id": 10003070,
+   "minimap": {
+    "left": -340,
+    "top": -1878,
+    "width": 2750,
+    "height": 2194
+   },
    "width": 2750,
    "height": 2194,
    "walkable": 16905,
@@ -1572,6 +2309,12 @@
   },
   {
    "id": 10003080,
+   "minimap": {
+    "left": -5560,
+    "top": -1312,
+    "width": 3110,
+    "height": 2108
+   },
    "width": 3110,
    "height": 2108,
    "walkable": 17986,
@@ -1583,6 +2326,12 @@
   },
   {
    "id": 10003081,
+   "minimap": {
+    "left": -2140,
+    "top": -455,
+    "width": 1400,
+    "height": 1431
+   },
    "width": 1400,
    "height": 1431,
    "walkable": 5084,
@@ -1594,6 +2343,12 @@
   },
   {
    "id": 10003090,
+   "minimap": {
+    "left": -1644,
+    "top": -1401,
+    "width": 3079,
+    "height": 1686
+   },
    "width": 3079,
    "height": 1686,
    "walkable": 10497,
@@ -1605,6 +2360,12 @@
   },
   {
    "id": 10003091,
+   "minimap": {
+    "left": -1952,
+    "top": -1272,
+    "width": 3581,
+    "height": 1554
+   },
    "width": 3581,
    "height": 1554,
    "walkable": 12075,
@@ -1616,6 +2377,12 @@
   },
   {
    "id": 10003092,
+   "minimap": {
+    "left": -1441,
+    "top": -1444,
+    "width": 3191,
+    "height": 1729
+   },
    "width": 3191,
    "height": 1729,
    "walkable": 9850,
@@ -1627,6 +2394,12 @@
   },
   {
    "id": 10003093,
+   "minimap": {
+    "left": -1742,
+    "top": -1676,
+    "width": 3565,
+    "height": 1944
+   },
    "width": 3565,
    "height": 1944,
    "walkable": 12044,
@@ -1638,6 +2411,12 @@
   },
   {
    "id": 10003094,
+   "minimap": {
+    "left": -1548,
+    "top": -1590,
+    "width": 3249,
+    "height": 1875
+   },
    "width": 3249,
    "height": 1875,
    "walkable": 12526,
@@ -1649,6 +2428,12 @@
   },
   {
    "id": 10003095,
+   "minimap": {
+    "left": -1536,
+    "top": -1590,
+    "width": 2199,
+    "height": 1875
+   },
    "width": 2199,
    "height": 1875,
    "walkable": 9878,
@@ -1660,6 +2445,12 @@
   },
   {
    "id": 10003096,
+   "minimap": {
+    "left": -1566,
+    "top": -1590,
+    "width": 1758,
+    "height": 1875
+   },
    "width": 1758,
    "height": 1875,
    "walkable": 7459,
@@ -1671,6 +2462,12 @@
   },
   {
    "id": 10003097,
+   "minimap": {
+    "left": -1607,
+    "top": -1590,
+    "width": 1799,
+    "height": 1875
+   },
    "width": 1799,
    "height": 1875,
    "walkable": 7500,
@@ -1682,6 +2479,7 @@
   },
   {
    "id": 10003098,
+   "minimap": null,
    "width": 780,
    "height": 749,
    "walkable": 1088,
@@ -1693,6 +2491,12 @@
   },
   {
    "id": 10003100,
+   "minimap": {
+    "left": -1054,
+    "top": -1424,
+    "width": 4810,
+    "height": 2860
+   },
    "width": 4530,
    "height": 2800,
    "walkable": 40821,
@@ -1704,6 +2508,12 @@
   },
   {
    "id": 10003101,
+   "minimap": {
+    "left": -694,
+    "top": -1484,
+    "width": 1570,
+    "height": 2020
+   },
    "width": 1300,
    "height": 2010,
    "walkable": 7385,
@@ -1715,6 +2525,12 @@
   },
   {
    "id": 10003102,
+   "minimap": {
+    "left": -1144,
+    "top": 196,
+    "width": 2560,
+    "height": 940
+   },
    "width": 2250,
    "height": 860,
    "walkable": 7068,
@@ -1726,6 +2542,12 @@
   },
   {
    "id": 10003103,
+   "minimap": {
+    "left": -1144,
+    "top": -2024,
+    "width": 1570,
+    "height": 3160
+   },
    "width": 1280,
    "height": 3100,
    "walkable": 9060,
@@ -1737,6 +2559,12 @@
   },
   {
    "id": 10003104,
+   "minimap": {
+    "left": -1774,
+    "top": -1964,
+    "width": 2290,
+    "height": 3100
+   },
    "width": 1990,
    "height": 3000,
    "walkable": 8590,
@@ -1748,6 +2576,12 @@
   },
   {
    "id": 10003105,
+   "minimap": {
+    "left": -1144,
+    "top": 196,
+    "width": 2560,
+    "height": 940
+   },
    "width": 2250,
    "height": 860,
    "walkable": 7068,
@@ -1759,6 +2593,12 @@
   },
   {
    "id": 10003106,
+   "minimap": {
+    "left": -1144,
+    "top": -2684,
+    "width": 1660,
+    "height": 3820
+   },
    "width": 1380,
    "height": 3730,
    "walkable": 10354,
@@ -1770,6 +2610,12 @@
   },
   {
    "id": 10003107,
+   "minimap": {
+    "left": -1144,
+    "top": 136,
+    "width": 4540,
+    "height": 1060
+   },
    "width": 4260,
    "height": 920,
    "walkable": 11465,
@@ -1781,6 +2627,12 @@
   },
   {
    "id": 10003108,
+   "minimap": {
+    "left": -1144,
+    "top": -2024,
+    "width": 1390,
+    "height": 3940
+   },
    "width": 1110,
    "height": 3850,
    "walkable": 9390,
@@ -1792,6 +2644,12 @@
   },
   {
    "id": 10003109,
+   "minimap": {
+    "left": -1144,
+    "top": 196,
+    "width": 2560,
+    "height": 940
+   },
    "width": 2250,
    "height": 860,
    "walkable": 7068,
@@ -1803,6 +2661,12 @@
   },
   {
    "id": 10003110,
+   "minimap": {
+    "left": -1153,
+    "top": -1144,
+    "width": 2774,
+    "height": 1429
+   },
    "width": 2774,
    "height": 1429,
    "walkable": 6002,
@@ -1814,6 +2678,12 @@
   },
   {
    "id": 10003111,
+   "minimap": {
+    "left": -1272,
+    "top": -1027,
+    "width": 2987,
+    "height": 1312
+   },
    "width": 2987,
    "height": 1312,
    "walkable": 6215,
@@ -1825,6 +2695,7 @@
   },
   {
    "id": 10003112,
+   "minimap": null,
    "width": 780,
    "height": 749,
    "walkable": 1088,
@@ -1836,6 +2707,12 @@
   },
   {
    "id": 10004000,
+   "minimap": {
+    "left": -238,
+    "top": -897,
+    "width": 3266,
+    "height": 3082
+   },
    "width": 3266,
    "height": 3082,
    "walkable": 24406,
@@ -1847,6 +2724,7 @@
   },
   {
    "id": 10004001,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2753,
@@ -1858,6 +2736,7 @@
   },
   {
    "id": 10004002,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2070,
@@ -1869,6 +2748,7 @@
   },
   {
    "id": 10004003,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 2508,
@@ -1880,6 +2760,12 @@
   },
   {
    "id": 10004010,
+   "minimap": {
+    "left": -1318,
+    "top": 1087,
+    "width": 3626,
+    "height": 1218
+   },
    "width": 3626,
    "height": 1218,
    "walkable": 9163,
@@ -1891,6 +2777,12 @@
   },
   {
    "id": 10004020,
+   "minimap": {
+    "left": -1453,
+    "top": 621,
+    "width": 2726,
+    "height": 1834
+   },
    "width": 2726,
    "height": 1834,
    "walkable": 9168,
@@ -1902,6 +2794,12 @@
   },
   {
    "id": 10004021,
+   "minimap": {
+    "left": -1654,
+    "top": 973,
+    "width": 1757,
+    "height": 2142
+   },
    "width": 1757,
    "height": 2142,
    "walkable": 9340,
@@ -1913,6 +2811,12 @@
   },
   {
    "id": 10004022,
+   "minimap": {
+    "left": -1641,
+    "top": 692,
+    "width": 1744,
+    "height": 2423
+   },
    "width": 1744,
    "height": 2423,
    "walkable": 12207,
@@ -1924,6 +2828,12 @@
   },
   {
    "id": 10004023,
+   "minimap": {
+    "left": -1723,
+    "top": 1140,
+    "width": 1916,
+    "height": 1915
+   },
    "width": 1916,
    "height": 1915,
    "walkable": 9357,
@@ -1935,6 +2845,12 @@
   },
   {
    "id": 10004030,
+   "minimap": {
+    "left": -373,
+    "top": -1455,
+    "width": 3266,
+    "height": 2230
+   },
    "width": 3266,
    "height": 2230,
    "walkable": 17271,
@@ -1946,6 +2862,12 @@
   },
   {
    "id": 10004040,
+   "minimap": {
+    "left": -1363,
+    "top": 966,
+    "width": 3896,
+    "height": 1369
+   },
    "width": 3896,
    "height": 1369,
    "walkable": 11080,
@@ -1957,6 +2879,12 @@
   },
   {
    "id": 10004041,
+   "minimap": {
+    "left": -643,
+    "top": 975,
+    "width": 2726,
+    "height": 1480
+   },
    "width": 2726,
    "height": 1480,
    "walkable": 9711,
@@ -1968,6 +2896,12 @@
   },
   {
    "id": 10004042,
+   "minimap": {
+    "left": -103,
+    "top": 1268,
+    "width": 2096,
+    "height": 1127
+   },
    "width": 2096,
    "height": 1127,
    "walkable": 7084,
@@ -1979,6 +2913,12 @@
   },
   {
    "id": 10004050,
+   "minimap": {
+    "left": -103,
+    "top": 334,
+    "width": 2006,
+    "height": 2061
+   },
    "width": 2006,
    "height": 2061,
    "walkable": 7199,
@@ -1990,6 +2930,12 @@
   },
   {
    "id": 10004051,
+   "minimap": {
+    "left": -103,
+    "top": 582,
+    "width": 2006,
+    "height": 1813
+   },
    "width": 2006,
    "height": 1813,
    "walkable": 5770,
@@ -2001,6 +2947,12 @@
   },
   {
    "id": 10004052,
+   "minimap": {
+    "left": -103,
+    "top": 588,
+    "width": 2006,
+    "height": 1807
+   },
    "width": 2006,
    "height": 1807,
    "walkable": 6266,
@@ -2012,6 +2964,12 @@
   },
   {
    "id": 10004053,
+   "minimap": {
+    "left": -103,
+    "top": 334,
+    "width": 2006,
+    "height": 2061
+   },
    "width": 2006,
    "height": 2061,
    "walkable": 7142,
@@ -2023,6 +2981,12 @@
   },
   {
    "id": 10004054,
+   "minimap": {
+    "left": -103,
+    "top": 912,
+    "width": 2006,
+    "height": 1485
+   },
    "width": 2006,
    "height": 1485,
    "walkable": 7758,
@@ -2034,6 +2998,12 @@
   },
   {
    "id": 10004055,
+   "minimap": {
+    "left": 77,
+    "top": 1131,
+    "width": 1826,
+    "height": 1265
+   },
    "width": 1826,
    "height": 1265,
    "walkable": 4861,
@@ -2045,6 +3015,12 @@
   },
   {
    "id": 10004056,
+   "minimap": {
+    "left": -13,
+    "top": 495,
+    "width": 2006,
+    "height": 1960
+   },
    "width": 2006,
    "height": 1960,
    "walkable": 9346,
@@ -2056,6 +3032,12 @@
   },
   {
    "id": 10004057,
+   "minimap": {
+    "left": 257,
+    "top": 1114,
+    "width": 1379,
+    "height": 1521
+   },
    "width": 1379,
    "height": 1521,
    "walkable": 3798,
@@ -2067,6 +3049,12 @@
   },
   {
    "id": 10004060,
+   "minimap": {
+    "left": -103,
+    "top": 567,
+    "width": 2096,
+    "height": 1828
+   },
    "width": 2096,
    "height": 1828,
    "walkable": 5601,
@@ -2078,6 +3066,12 @@
   },
   {
    "id": 10004070,
+   "minimap": {
+    "left": -103,
+    "top": 508,
+    "width": 2096,
+    "height": 1887
+   },
    "width": 2096,
    "height": 1887,
    "walkable": 5601,
@@ -2089,6 +3083,12 @@
   },
   {
    "id": 10004080,
+   "minimap": {
+    "left": -103,
+    "top": 552,
+    "width": 2096,
+    "height": 1843
+   },
    "width": 2096,
    "height": 1843,
    "walkable": 5479,
@@ -2100,6 +3100,12 @@
   },
   {
    "id": 10004090,
+   "minimap": {
+    "left": -103,
+    "top": -705,
+    "width": 2276,
+    "height": 3820
+   },
    "width": 2276,
    "height": 3820,
    "walkable": 21639,
@@ -2111,6 +3117,12 @@
   },
   {
    "id": 10004091,
+   "minimap": {
+    "left": -103,
+    "top": 825,
+    "width": 1466,
+    "height": 1570
+   },
    "width": 1466,
    "height": 1570,
    "walkable": 4734,
@@ -2122,6 +3134,12 @@
   },
   {
    "id": 10004100,
+   "minimap": {
+    "left": -823,
+    "top": 26,
+    "width": 2906,
+    "height": 2189
+   },
    "width": 2906,
    "height": 2189,
    "walkable": 16041,
@@ -2133,6 +3151,12 @@
   },
   {
    "id": 10004101,
+   "minimap": {
+    "left": -553,
+    "top": 620,
+    "width": 1736,
+    "height": 1895
+   },
    "width": 1736,
    "height": 1895,
    "walkable": 7800,
@@ -2144,6 +3168,12 @@
   },
   {
    "id": 10004102,
+   "minimap": {
+    "left": -643,
+    "top": 1335,
+    "width": 2186,
+    "height": 1720
+   },
    "width": 2186,
    "height": 1720,
    "walkable": 7689,
@@ -2155,6 +3185,12 @@
   },
   {
    "id": 10004110,
+   "minimap": {
+    "left": -823,
+    "top": 525,
+    "width": 2366,
+    "height": 1690
+   },
    "width": 2366,
    "height": 1690,
    "walkable": 8349,
@@ -2166,6 +3202,12 @@
   },
   {
    "id": 10004111,
+   "minimap": {
+    "left": -1453,
+    "top": 559,
+    "width": 2996,
+    "height": 1656
+   },
    "width": 2996,
    "height": 1656,
    "walkable": 7974,
@@ -2177,6 +3219,12 @@
   },
   {
    "id": 10004112,
+   "minimap": {
+    "left": -193,
+    "top": 559,
+    "width": 2546,
+    "height": 1656
+   },
    "width": 2546,
    "height": 1656,
    "walkable": 6546,
@@ -2188,6 +3236,12 @@
   },
   {
    "id": 10004113,
+   "minimap": {
+    "left": 77,
+    "top": 559,
+    "width": 2276,
+    "height": 1656
+   },
    "width": 2276,
    "height": 1656,
    "walkable": 6399,
@@ -2199,6 +3253,12 @@
   },
   {
    "id": 10004114,
+   "minimap": {
+    "left": 77,
+    "top": 559,
+    "width": 2276,
+    "height": 1656
+   },
    "width": 2276,
    "height": 1656,
    "walkable": 6022,
@@ -2210,6 +3270,12 @@
   },
   {
    "id": 10004115,
+   "minimap": {
+    "left": -193,
+    "top": 559,
+    "width": 2546,
+    "height": 1656
+   },
    "width": 2546,
    "height": 1656,
    "walkable": 6676,
@@ -2221,6 +3287,12 @@
   },
   {
    "id": 10004120,
+   "minimap": {
+    "left": -643,
+    "top": 327,
+    "width": 2186,
+    "height": 2008
+   },
    "width": 2186,
    "height": 2008,
    "walkable": 7811,
@@ -2232,6 +3304,12 @@
   },
   {
    "id": 10004121,
+   "minimap": {
+    "left": -643,
+    "top": -29,
+    "width": 2186,
+    "height": 2244
+   },
    "width": 2186,
    "height": 2244,
    "walkable": 7060,
@@ -2243,6 +3321,12 @@
   },
   {
    "id": 10004130,
+   "minimap": {
+    "left": -733,
+    "top": -621,
+    "width": 1736,
+    "height": 1576
+   },
    "width": 1736,
    "height": 1576,
    "walkable": 6874,
@@ -2254,6 +3338,12 @@
   },
   {
    "id": 10004131,
+   "minimap": {
+    "left": -373,
+    "top": -1198,
+    "width": 2006,
+    "height": 1913
+   },
    "width": 2006,
    "height": 1913,
    "walkable": 9957,
@@ -2265,6 +3355,12 @@
   },
   {
    "id": 10004132,
+   "minimap": {
+    "left": -913,
+    "top": -870,
+    "width": 1736,
+    "height": 1465
+   },
    "width": 1736,
    "height": 1465,
    "walkable": 5195,
@@ -2276,6 +3372,12 @@
   },
   {
    "id": 10004133,
+   "minimap": {
+    "left": -2083,
+    "top": 188,
+    "width": 2456,
+    "height": 1367
+   },
    "width": 2456,
    "height": 1367,
    "walkable": 9674,
@@ -2287,6 +3389,12 @@
   },
   {
    "id": 10004134,
+   "minimap": {
+    "left": -958,
+    "top": -847,
+    "width": 2006,
+    "height": 1232
+   },
    "width": 2006,
    "height": 1232,
    "walkable": 7127,
@@ -2298,6 +3406,12 @@
   },
   {
    "id": 10004135,
+   "minimap": {
+    "left": -1093,
+    "top": -865,
+    "width": 2006,
+    "height": 1220
+   },
    "width": 2006,
    "height": 1220,
    "walkable": 6847,
@@ -2309,6 +3423,12 @@
   },
   {
    "id": 10004136,
+   "minimap": {
+    "left": -823,
+    "top": -644,
+    "width": 1646,
+    "height": 1239
+   },
    "width": 1646,
    "height": 1239,
    "walkable": 5862,
@@ -2320,6 +3440,12 @@
   },
   {
    "id": 10004137,
+   "minimap": {
+    "left": -553,
+    "top": -1408,
+    "width": 1646,
+    "height": 1823
+   },
    "width": 1646,
    "height": 1823,
    "walkable": 8330,
@@ -2331,6 +3457,12 @@
   },
   {
    "id": 10004138,
+   "minimap": {
+    "left": -1070,
+    "top": -1389,
+    "width": 1960,
+    "height": 1604
+   },
    "width": 1960,
    "height": 1604,
    "walkable": 7121,
@@ -2342,6 +3474,12 @@
   },
   {
    "id": 10004140,
+   "minimap": {
+    "left": -385,
+    "top": -1500,
+    "width": 859,
+    "height": 1941
+   },
    "width": 850,
    "height": 1897,
    "walkable": 4684,
@@ -2353,6 +3491,12 @@
   },
   {
    "id": 10004141,
+   "minimap": {
+    "left": -384,
+    "top": -1380,
+    "width": 858,
+    "height": 1881
+   },
    "width": 850,
    "height": 1774,
    "walkable": 4834,
@@ -2364,6 +3508,12 @@
   },
   {
    "id": 10004142,
+   "minimap": {
+    "left": -384,
+    "top": -1380,
+    "width": 858,
+    "height": 1881
+   },
    "width": 850,
    "height": 2139,
    "walkable": 3428,
@@ -2375,6 +3525,12 @@
   },
   {
    "id": 10005000,
+   "minimap": {
+    "left": -428,
+    "top": -735,
+    "width": 2476,
+    "height": 1300
+   },
    "width": 2476,
    "height": 1300,
    "walkable": 4682,
@@ -2386,6 +3542,7 @@
   },
   {
    "id": 10005001,
+   "minimap": null,
    "width": 800,
    "height": 741,
    "walkable": 2393,
@@ -2397,6 +3554,7 @@
   },
   {
    "id": 10005002,
+   "minimap": null,
    "width": 800,
    "height": 620,
    "walkable": 2911,
@@ -2408,6 +3566,7 @@
   },
   {
    "id": 10005003,
+   "minimap": null,
    "width": 800,
    "height": 620,
    "walkable": 2911,
@@ -2419,6 +3578,12 @@
   },
   {
    "id": 10005010,
+   "minimap": {
+    "left": -1373,
+    "top": -2700,
+    "width": 1756,
+    "height": 3475
+   },
    "width": 1756,
    "height": 3475,
    "walkable": 13791,
@@ -2430,6 +3595,12 @@
   },
   {
    "id": 10005011,
+   "minimap": {
+    "left": -653,
+    "top": -1620,
+    "width": 1666,
+    "height": 2095
+   },
    "width": 1666,
    "height": 2095,
    "walkable": 8760,
@@ -2441,6 +3612,12 @@
   },
   {
    "id": 10005012,
+   "minimap": {
+    "left": -743,
+    "top": -1455,
+    "width": 1846,
+    "height": 1990
+   },
    "width": 1846,
    "height": 1990,
    "walkable": 7974,
@@ -2452,6 +3629,12 @@
   },
   {
    "id": 10005020,
+   "minimap": {
+    "left": -1733,
+    "top": -2943,
+    "width": 2116,
+    "height": 3298
+   },
    "width": 2116,
    "height": 3298,
    "walkable": 19535,
@@ -2463,6 +3646,12 @@
   },
   {
    "id": 10005030,
+   "minimap": {
+    "left": -563,
+    "top": -1993,
+    "width": 2206,
+    "height": 2528
+   },
    "width": 2206,
    "height": 2528,
    "walkable": 7330,
@@ -2474,6 +3663,12 @@
   },
   {
    "id": 10005031,
+   "minimap": {
+    "left": -563,
+    "top": -1993,
+    "width": 1486,
+    "height": 2528
+   },
    "width": 1486,
    "height": 2528,
    "walkable": 3968,
@@ -2485,6 +3680,12 @@
   },
   {
    "id": 10005040,
+   "minimap": {
+    "left": -158,
+    "top": -3045,
+    "width": 1396,
+    "height": 3670
+   },
    "width": 1396,
    "height": 3670,
    "walkable": 5960,
@@ -2496,6 +3697,12 @@
   },
   {
    "id": 10005041,
+   "minimap": {
+    "left": -158,
+    "top": -2685,
+    "width": 1486,
+    "height": 3310
+   },
    "width": 1486,
    "height": 3310,
    "walkable": 8320,
@@ -2507,6 +3714,12 @@
   },
   {
    "id": 10005042,
+   "minimap": {
+    "left": -248,
+    "top": -2925,
+    "width": 1666,
+    "height": 3550
+   },
    "width": 1666,
    "height": 3550,
    "walkable": 8820,
@@ -2518,6 +3731,12 @@
   },
   {
    "id": 10005043,
+   "minimap": {
+    "left": -518,
+    "top": -2068,
+    "width": 1936,
+    "height": 2693
+   },
    "width": 1936,
    "height": 2693,
    "walkable": 13010,
@@ -2529,6 +3748,12 @@
   },
   {
    "id": 10005044,
+   "minimap": {
+    "left": -158,
+    "top": -2503,
+    "width": 1846,
+    "height": 3128
+   },
    "width": 1846,
    "height": 3128,
    "walkable": 9320,
@@ -2540,6 +3765,12 @@
   },
   {
    "id": 10005045,
+   "minimap": {
+    "left": -158,
+    "top": -2144,
+    "width": 1576,
+    "height": 2769
+   },
    "width": 1576,
    "height": 2769,
    "walkable": 9470,
@@ -2551,6 +3782,12 @@
   },
   {
    "id": 10005046,
+   "minimap": {
+    "left": -518,
+    "top": -3705,
+    "width": 1756,
+    "height": 4390
+   },
    "width": 1756,
    "height": 4390,
    "walkable": 13016,
@@ -2562,6 +3799,12 @@
   },
   {
    "id": 10005050,
+   "minimap": {
+    "left": -518,
+    "top": -345,
+    "width": 1396,
+    "height": 2830
+   },
    "width": 1396,
    "height": 2830,
    "walkable": 5457,
@@ -2573,6 +3816,12 @@
   },
   {
    "id": 10005051,
+   "minimap": {
+    "left": -698,
+    "top": -300,
+    "width": 1396,
+    "height": 2785
+   },
    "width": 1396,
    "height": 2785,
    "walkable": 6780,
@@ -2584,6 +3833,12 @@
   },
   {
    "id": 10005052,
+   "minimap": {
+    "left": -608,
+    "top": -870,
+    "width": 1396,
+    "height": 3355
+   },
    "width": 1396,
    "height": 3355,
    "walkable": 6648,
@@ -2595,6 +3850,12 @@
   },
   {
    "id": 10005053,
+   "minimap": {
+    "left": -428,
+    "top": -150,
+    "width": 1396,
+    "height": 2635
+   },
    "width": 1396,
    "height": 2635,
    "walkable": 5723,
@@ -2606,6 +3867,12 @@
   },
   {
    "id": 10005054,
+   "minimap": {
+    "left": -608,
+    "top": -450,
+    "width": 2026,
+    "height": 3535
+   },
    "width": 2026,
    "height": 3535,
    "walkable": 12241,
@@ -2617,6 +3884,12 @@
   },
   {
    "id": 10005060,
+   "minimap": {
+    "left": -630,
+    "top": -240,
+    "width": 3240,
+    "height": 2460
+   },
    "width": 3240,
    "height": 2460,
    "walkable": 7828,
@@ -2628,6 +3901,12 @@
   },
   {
    "id": 10005061,
+   "minimap": {
+    "left": -450,
+    "top": -540,
+    "width": 2880,
+    "height": 2400
+   },
    "width": 2880,
    "height": 2400,
    "walkable": 9643,
@@ -2639,6 +3918,12 @@
   },
   {
    "id": 10005062,
+   "minimap": {
+    "left": -405,
+    "top": -510,
+    "width": 3600,
+    "height": 2280
+   },
    "width": 3600,
    "height": 2365,
    "walkable": 13358,
@@ -2650,6 +3935,12 @@
   },
   {
    "id": 10005063,
+   "minimap": {
+    "left": -900,
+    "top": -540,
+    "width": 3510,
+    "height": 2760
+   },
    "width": 3510,
    "height": 2760,
    "walkable": 10031,
@@ -2661,6 +3952,12 @@
   },
   {
    "id": 10005064,
+   "minimap": {
+    "left": -450,
+    "top": -900,
+    "width": 3510,
+    "height": 1380
+   },
    "width": 3510,
    "height": 1380,
    "walkable": 10207,
@@ -2672,6 +3969,12 @@
   },
   {
    "id": 10005065,
+   "minimap": {
+    "left": -540,
+    "top": -360,
+    "width": 3330,
+    "height": 3120
+   },
    "width": 3330,
    "height": 3120,
    "walkable": 12777,
@@ -2683,6 +3986,12 @@
   },
   {
    "id": 10005066,
+   "minimap": {
+    "left": -720,
+    "top": -300,
+    "width": 3330,
+    "height": 2520
+   },
    "width": 3330,
    "height": 2520,
    "walkable": 10405,
@@ -2694,6 +4003,12 @@
   },
   {
    "id": 10005067,
+   "minimap": {
+    "left": -450,
+    "top": -1140,
+    "width": 3330,
+    "height": 2640
+   },
    "width": 3330,
    "height": 2640,
    "walkable": 10624,
@@ -2705,6 +4020,12 @@
   },
   {
    "id": 10005070,
+   "minimap": {
+    "left": -270,
+    "top": -1080,
+    "width": 3960,
+    "height": 2640
+   },
    "width": 3960,
    "height": 2640,
    "walkable": 18596,
@@ -2716,6 +4037,12 @@
   },
   {
    "id": 10005071,
+   "minimap": {
+    "left": -810,
+    "top": -300,
+    "width": 1710,
+    "height": 2760
+   },
    "width": 1710,
    "height": 2760,
    "walkable": 8213,
@@ -2727,6 +4054,12 @@
   },
   {
    "id": 10005072,
+   "minimap": {
+    "left": -900,
+    "top": -600,
+    "width": 1620,
+    "height": 2520
+   },
    "width": 1620,
    "height": 2520,
    "walkable": 5498,
@@ -2738,6 +4071,12 @@
   },
   {
    "id": 10005073,
+   "minimap": {
+    "left": -810,
+    "top": -420,
+    "width": 1710,
+    "height": 2340
+   },
    "width": 1710,
    "height": 2340,
    "walkable": 5367,
@@ -2749,6 +4088,12 @@
   },
   {
    "id": 10005074,
+   "minimap": {
+    "left": -540,
+    "top": -720,
+    "width": 1440,
+    "height": 2640
+   },
    "width": 1440,
    "height": 2640,
    "walkable": 6422,
@@ -2760,6 +4105,12 @@
   },
   {
    "id": 10005075,
+   "minimap": {
+    "left": -450,
+    "top": -420,
+    "width": 2340,
+    "height": 1860
+   },
    "width": 2340,
    "height": 1860,
    "walkable": 5139,
@@ -2771,6 +4122,12 @@
   },
   {
    "id": 10005076,
+   "minimap": {
+    "left": -585,
+    "top": -840,
+    "width": 2969,
+    "height": 4530
+   },
    "width": 2969,
    "height": 4530,
    "walkable": 23053,
@@ -2782,6 +4139,12 @@
   },
   {
    "id": 10005077,
+   "minimap": {
+    "left": -720,
+    "top": -660,
+    "width": 2880,
+    "height": 3060
+   },
    "width": 2880,
    "height": 3060,
    "walkable": 15140,
@@ -2793,6 +4156,12 @@
   },
   {
    "id": 10005078,
+   "minimap": {
+    "left": -270,
+    "top": -1200,
+    "width": 1440,
+    "height": 1980
+   },
    "width": 1440,
    "height": 1980,
    "walkable": 4079,
@@ -2804,6 +4173,12 @@
   },
   {
    "id": 10005080,
+   "minimap": {
+    "left": -920,
+    "top": -499,
+    "width": 1836,
+    "height": 1800
+   },
    "width": 800,
    "height": 1590,
    "walkable": 1669,
@@ -2815,6 +4190,12 @@
   },
   {
    "id": 10005090,
+   "minimap": {
+    "left": -450,
+    "top": -2640,
+    "width": 2250,
+    "height": 3300
+   },
    "width": 2250,
    "height": 3300,
    "walkable": 12764,
@@ -2826,6 +4207,12 @@
   },
   {
    "id": 10005091,
+   "minimap": {
+    "left": -381,
+    "top": -571,
+    "width": 1390,
+    "height": 1941
+   },
    "width": 1390,
    "height": 1941,
    "walkable": 6980,
@@ -2837,6 +4224,12 @@
   },
   {
    "id": 10005100,
+   "minimap": {
+    "left": -585,
+    "top": -930,
+    "width": 1710,
+    "height": 3120
+   },
    "width": 1710,
    "height": 3120,
    "walkable": 8008,
@@ -2848,6 +4241,12 @@
   },
   {
    "id": 10005101,
+   "minimap": {
+    "left": -573,
+    "top": -600,
+    "width": 2226,
+    "height": 1190
+   },
    "width": 2226,
    "height": 1190,
    "walkable": 4706,
@@ -2859,6 +4258,12 @@
   },
   {
    "id": 10005102,
+   "minimap": {
+    "left": -393,
+    "top": -1260,
+    "width": 2046,
+    "height": 1730
+   },
    "width": 2046,
    "height": 1730,
    "walkable": 4287,
@@ -2870,6 +4275,12 @@
   },
   {
    "id": 10005103,
+   "minimap": {
+    "left": -400,
+    "top": -900,
+    "width": 2510,
+    "height": 1320
+   },
    "width": 2510,
    "height": 1320,
    "walkable": 4635,
@@ -2881,6 +4292,12 @@
   },
   {
    "id": 10005104,
+   "minimap": {
+    "left": -490,
+    "top": -960,
+    "width": 2150,
+    "height": 1380
+   },
    "width": 2150,
    "height": 1380,
    "walkable": 4198,
@@ -2892,6 +4309,12 @@
   },
   {
    "id": 10005105,
+   "minimap": {
+    "left": -424,
+    "top": -1058,
+    "width": 1566,
+    "height": 1378
+   },
    "width": 1566,
    "height": 1378,
    "walkable": 6065,
@@ -2903,6 +4326,12 @@
   },
   {
    "id": 10006000,
+   "minimap": {
+    "left": -299,
+    "top": -720,
+    "width": 2488,
+    "height": 1305
+   },
    "width": 2488,
    "height": 1305,
    "walkable": 2926,
@@ -2914,6 +4343,7 @@
   },
   {
    "id": 10006001,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 1958,
@@ -2925,6 +4355,7 @@
   },
   {
    "id": 10006002,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 1716,
@@ -2936,6 +4367,12 @@
   },
   {
    "id": 10006003,
+   "minimap": {
+    "left": 61,
+    "top": -600,
+    "width": 1498,
+    "height": 1185
+   },
    "width": 1498,
    "height": 1185,
    "walkable": 1796,
@@ -2947,6 +4384,12 @@
   },
   {
    "id": 10006010,
+   "minimap": {
+    "left": 1051,
+    "top": -900,
+    "width": 3208,
+    "height": 1665
+   },
    "width": 3208,
    "height": 1665,
    "walkable": 6177,
@@ -2958,6 +4401,12 @@
   },
   {
    "id": 10006020,
+   "minimap": {
+    "left": 2311,
+    "top": -3360,
+    "width": 1408,
+    "height": 1905
+   },
    "width": 1408,
    "height": 1905,
    "walkable": 5209,
@@ -2969,6 +4418,12 @@
   },
   {
    "id": 10006022,
+   "minimap": {
+    "left": -1469,
+    "top": -3325,
+    "width": 4828,
+    "height": 2350
+   },
    "width": 4828,
    "height": 2350,
    "walkable": 25807,
@@ -2980,6 +4435,12 @@
   },
   {
    "id": 10006030,
+   "minimap": {
+    "left": 1501,
+    "top": -540,
+    "width": 2578,
+    "height": 1545
+   },
    "width": 2578,
    "height": 1545,
    "walkable": 4398,
@@ -2991,6 +4452,12 @@
   },
   {
    "id": 10006031,
+   "minimap": {
+    "left": 1591,
+    "top": -560,
+    "width": 2488,
+    "height": 1385
+   },
    "width": 2488,
    "height": 1385,
    "walkable": 7035,
@@ -3002,6 +4469,12 @@
   },
   {
    "id": 10006040,
+   "minimap": {
+    "left": -1019,
+    "top": -1140,
+    "width": 3568,
+    "height": 2280
+   },
    "width": 3748,
    "height": 2145,
    "walkable": 8746,
@@ -3013,6 +4486,12 @@
   },
   {
    "id": 10006050,
+   "minimap": {
+    "left": -119,
+    "top": -2663,
+    "width": 3388,
+    "height": 1943
+   },
    "width": 3388,
    "height": 1943,
    "walkable": 9564,
@@ -3024,6 +4503,12 @@
   },
   {
    "id": 10006060,
+   "minimap": {
+    "left": -1154,
+    "top": -2048,
+    "width": 4198,
+    "height": 1703
+   },
    "width": 4198,
    "height": 1703,
    "walkable": 9562,
@@ -3035,6 +4520,12 @@
   },
   {
    "id": 10006070,
+   "minimap": {
+    "left": -389,
+    "top": -600,
+    "width": 4648,
+    "height": 1605
+   },
    "width": 4648,
    "height": 1605,
    "walkable": 10967,
@@ -3046,6 +4537,12 @@
   },
   {
    "id": 10006071,
+   "minimap": {
+    "left": 1170,
+    "top": -3240,
+    "width": 1530,
+    "height": 3285
+   },
    "width": 1530,
    "height": 3285,
    "walkable": 6728,
@@ -3057,6 +4554,12 @@
   },
   {
    "id": 10006072,
+   "minimap": {
+    "left": 601,
+    "top": -3200,
+    "width": 2308,
+    "height": 3245
+   },
    "width": 2308,
    "height": 3245,
    "walkable": 11650,
@@ -3068,6 +4571,12 @@
   },
   {
    "id": 10006080,
+   "minimap": {
+    "left": -299,
+    "top": -480,
+    "width": 4648,
+    "height": 1305
+   },
    "width": 4648,
    "height": 1305,
    "walkable": 9443,
@@ -3079,6 +4588,12 @@
   },
   {
    "id": 10006090,
+   "minimap": {
+    "left": 1321,
+    "top": -1040,
+    "width": 1948,
+    "height": 2659
+   },
    "width": 1948,
    "height": 2659,
    "walkable": 6787,
@@ -3090,6 +4605,12 @@
   },
   {
    "id": 10006100,
+   "minimap": {
+    "left": -1064,
+    "top": -1530,
+    "width": 1588,
+    "height": 2819
+   },
    "width": 1588,
    "height": 2819,
    "walkable": 10197,
@@ -3101,6 +4622,12 @@
   },
   {
    "id": 10006110,
+   "minimap": {
+    "left": -1019,
+    "top": -60,
+    "width": 1588,
+    "height": 1979
+   },
    "width": 1588,
    "height": 1979,
    "walkable": 4794,
@@ -3112,6 +4639,12 @@
   },
   {
    "id": 10006120,
+   "minimap": {
+    "left": -1739,
+    "top": -60,
+    "width": 3118,
+    "height": 959
+   },
    "width": 3118,
    "height": 959,
    "walkable": 6067,
@@ -3123,6 +4656,12 @@
   },
   {
    "id": 10006121,
+   "minimap": {
+    "left": -1019,
+    "top": 0,
+    "width": 1588,
+    "height": 959
+   },
    "width": 1588,
    "height": 959,
    "walkable": 2688,
@@ -3134,6 +4673,7 @@
   },
   {
    "id": 10006122,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 1880,
@@ -3145,6 +4685,12 @@
   },
   {
    "id": 10006130,
+   "minimap": {
+    "left": -1829,
+    "top": -60,
+    "width": 3208,
+    "height": 959
+   },
    "width": 3208,
    "height": 959,
    "walkable": 6237,
@@ -3156,6 +4702,12 @@
   },
   {
    "id": 10006140,
+   "minimap": {
+    "left": -1199,
+    "top": -120,
+    "width": 2308,
+    "height": 1979
+   },
    "width": 2308,
    "height": 1979,
    "walkable": 6607,
@@ -3167,6 +4719,12 @@
   },
   {
    "id": 10006150,
+   "minimap": {
+    "left": -1334,
+    "top": -1530,
+    "width": 2128,
+    "height": 2819
+   },
    "width": 2128,
    "height": 2819,
    "walkable": 14071,
@@ -3178,6 +4736,7 @@
   },
   {
    "id": 10006152,
+   "minimap": null,
    "width": 800,
    "height": 600,
    "walkable": 1880,
@@ -3189,6 +4748,12 @@
   },
   {
    "id": 10006160,
+   "minimap": {
+    "left": 961,
+    "top": -480,
+    "width": 2668,
+    "height": 2099
+   },
    "width": 2668,
    "height": 2099,
    "walkable": 11937,
@@ -3200,6 +4765,12 @@
   },
   {
    "id": 10006161,
+   "minimap": {
+    "left": -1559,
+    "top": -780,
+    "width": 2398,
+    "height": 1859
+   },
    "width": 2398,
    "height": 1859,
    "walkable": 7829,
@@ -3211,6 +4782,12 @@
   },
   {
    "id": 10006162,
+   "minimap": {
+    "left": -1919,
+    "top": -60,
+    "width": 3658,
+    "height": 959
+   },
    "width": 3658,
    "height": 959,
    "walkable": 7347,
@@ -3222,6 +4799,12 @@
   },
   {
    "id": 10007000,
+   "minimap": {
+    "left": -1190,
+    "top": -850,
+    "width": 3180,
+    "height": 1190
+   },
    "width": 3180,
    "height": 1190,
    "walkable": 7653,
@@ -3233,6 +4816,12 @@
   },
   {
    "id": 10007010,
+   "minimap": {
+    "left": -1990,
+    "top": -1200,
+    "width": 3980,
+    "height": 1540
+   },
    "width": 3980,
    "height": 1540,
    "walkable": 11828,
@@ -3244,6 +4833,12 @@
   },
   {
    "id": 10007020,
+   "minimap": {
+    "left": -1995,
+    "top": -1900,
+    "width": 3985,
+    "height": 2240
+   },
    "width": 3985,
    "height": 2240,
    "walkable": 13218,
@@ -3255,6 +4850,12 @@
   },
   {
    "id": 10007021,
+   "minimap": {
+    "left": -530,
+    "top": -1600,
+    "width": 1580,
+    "height": 1940
+   },
    "width": 1580,
    "height": 1940,
    "walkable": 7939,
@@ -3266,6 +4867,12 @@
   },
   {
    "id": 10007030,
+   "minimap": {
+    "left": -1990,
+    "top": -1200,
+    "width": 3180,
+    "height": 1540
+   },
    "width": 3180,
    "height": 1540,
    "walkable": 8736,
@@ -3277,6 +4884,12 @@
   },
   {
    "id": 10007031,
+   "minimap": {
+    "left": -980,
+    "top": -1220,
+    "width": 1580,
+    "height": 1560
+   },
    "width": 1580,
    "height": 1560,
    "walkable": 6774,
@@ -3288,6 +4901,12 @@
   },
   {
    "id": 10007040,
+   "minimap": {
+    "left": -1990,
+    "top": -1400,
+    "width": 3180,
+    "height": 1740
+   },
    "width": 3180,
    "height": 1740,
    "walkable": 7072,
@@ -3299,6 +4918,12 @@
   },
   {
    "id": 80000000,
+   "minimap": {
+    "left": -1197,
+    "top": -1590,
+    "width": 2020,
+    "height": 1874
+   },
    "width": 2020,
    "height": 1874,
    "walkable": 8514,
@@ -3310,6 +4935,12 @@
   },
   {
    "id": 80000100,
+   "minimap": {
+    "left": -1618,
+    "top": -630,
+    "width": 1498,
+    "height": 910
+   },
    "width": 1498,
    "height": 910,
    "walkable": 3406,
@@ -3321,6 +4952,12 @@
   },
   {
    "id": 80000200,
+   "minimap": {
+    "left": -383,
+    "top": -597,
+    "width": 1936,
+    "height": 1312
+   },
    "width": 1936,
    "height": 1312,
    "walkable": 3597,
@@ -3332,6 +4969,12 @@
   },
   {
    "id": 80000300,
+   "minimap": {
+    "left": 337,
+    "top": -594,
+    "width": 1216,
+    "height": 1309
+   },
    "width": 1216,
    "height": 1309,
    "walkable": 3979,
@@ -3343,6 +4986,12 @@
   },
   {
    "id": 80000400,
+   "minimap": {
+    "left": -563,
+    "top": -3120,
+    "width": 1396,
+    "height": 2875
+   },
    "width": 1396,
    "height": 2875,
    "walkable": 6889,
@@ -3354,6 +5003,12 @@
   },
   {
    "id": 80000500,
+   "minimap": {
+    "left": -563,
+    "top": -1005,
+    "width": 1486,
+    "height": 1360
+   },
    "width": 1486,
    "height": 1360,
    "walkable": 6354,
@@ -3365,6 +5020,7 @@
   },
   {
    "id": 80000600,
+   "minimap": null,
    "width": 870,
    "height": 768,
    "walkable": 1294,
@@ -3376,6 +5032,12 @@
   },
   {
    "id": 80001000,
+   "minimap": {
+    "left": -360,
+    "top": -1200,
+    "width": 2340,
+    "height": 2640
+   },
    "width": 2340,
    "height": 2640,
    "walkable": 6944,
@@ -3387,6 +5049,12 @@
   },
   {
    "id": 80001100,
+   "minimap": {
+    "left": -496,
+    "top": -2549,
+    "width": 1082,
+    "height": 3418
+   },
    "width": 800,
    "height": 3260,
    "walkable": 5901,
@@ -3398,6 +5066,12 @@
   },
   {
    "id": 80001200,
+   "minimap": {
+    "left": -734,
+    "top": -1349,
+    "width": 1294,
+    "height": 2146
+   },
    "width": 1154,
    "height": 2146,
    "walkable": 9151,
@@ -3409,6 +5083,12 @@
   },
   {
    "id": 80001300,
+   "minimap": {
+    "left": -58,
+    "top": 645,
+    "width": 1376,
+    "height": 2080
+   },
    "width": 1376,
    "height": 2080,
    "walkable": 6629,
@@ -3420,6 +5100,12 @@
   },
   {
    "id": 80002000,
+   "minimap": {
+    "left": -478,
+    "top": -1076,
+    "width": 2126,
+    "height": 1300
+   },
    "width": 2126,
    "height": 1300,
    "walkable": 6343,
@@ -3431,6 +5117,12 @@
   },
   {
    "id": 80002001,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3442,6 +5134,12 @@
   },
   {
    "id": 80002002,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3453,6 +5151,12 @@
   },
   {
    "id": 80002003,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3464,6 +5168,12 @@
   },
   {
    "id": 80002004,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3475,6 +5185,12 @@
   },
   {
    "id": 80002005,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3486,6 +5202,12 @@
   },
   {
    "id": 80002006,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3497,6 +5219,12 @@
   },
   {
    "id": 80002007,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3508,6 +5236,12 @@
   },
   {
    "id": 80002008,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3519,6 +5253,12 @@
   },
   {
    "id": 80002009,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3530,6 +5270,12 @@
   },
   {
    "id": 80002010,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3541,6 +5287,12 @@
   },
   {
    "id": 80002011,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3552,6 +5304,12 @@
   },
   {
    "id": 80002012,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3563,6 +5321,12 @@
   },
   {
    "id": 80002013,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3574,6 +5338,12 @@
   },
   {
    "id": 80002014,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3585,6 +5355,12 @@
   },
   {
    "id": 80002015,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3596,6 +5372,12 @@
   },
   {
    "id": 80002016,
+   "minimap": {
+    "left": -478,
+    "top": -805,
+    "width": 1496,
+    "height": 1029
+   },
    "width": 1496,
    "height": 1029,
    "walkable": 3961,
@@ -3607,6 +5389,12 @@
   },
   {
    "id": 80002017,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3618,6 +5406,12 @@
   },
   {
    "id": 80002018,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3629,6 +5423,12 @@
   },
   {
    "id": 80002019,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3640,6 +5440,12 @@
   },
   {
    "id": 80002020,
+   "minimap": {
+    "left": -688,
+    "top": 615,
+    "width": 1466,
+    "height": 1090
+   },
    "width": 1466,
    "height": 1090,
    "walkable": 3784,
@@ -3651,6 +5457,12 @@
   },
   {
    "id": 80003000,
+   "minimap": {
+    "left": -1010,
+    "top": -1092,
+    "width": 1844,
+    "height": 1512
+   },
    "width": 1844,
    "height": 1512,
    "walkable": 8544,
@@ -3662,6 +5474,12 @@
   },
   {
    "id": 80003100,
+   "minimap": {
+    "left": -839,
+    "top": -385,
+    "width": 1408,
+    "height": 850
+   },
    "width": 1408,
    "height": 850,
    "walkable": 1998,
@@ -3673,6 +5491,12 @@
   },
   {
    "id": 80003200,
+   "minimap": {
+    "left": -389,
+    "top": -1401,
+    "width": 2128,
+    "height": 1866
+   },
    "width": 2128,
    "height": 1866,
    "walkable": 9035,
@@ -3684,6 +5508,12 @@
   },
   {
    "id": 80003300,
+   "minimap": {
+    "left": -839,
+    "top": -303,
+    "width": 1408,
+    "height": 768
+   },
    "width": 1408,
    "height": 768,
    "walkable": 1428,
@@ -3695,6 +5525,12 @@
   },
   {
    "id": 80003400,
+   "minimap": {
+    "left": -749,
+    "top": -385,
+    "width": 1408,
+    "height": 850
+   },
    "width": 1408,
    "height": 850,
    "walkable": 1998,
@@ -3706,6 +5542,12 @@
   },
   {
    "id": 88000000,
+   "minimap": {
+    "left": -749,
+    "top": -477,
+    "width": 1408,
+    "height": 942
+   },
    "width": 1408,
    "height": 942,
    "walkable": 2990,
@@ -3717,6 +5559,12 @@
   },
   {
    "id": 88001000,
+   "minimap": {
+    "left": -655,
+    "top": -761,
+    "width": 1400,
+    "height": 1061
+   },
    "width": 1400,
    "height": 1061,
    "walkable": 3842,
@@ -3728,6 +5576,7 @@
   },
   {
    "id": 89000000,
+   "minimap": null,
    "width": 508,
    "height": 850,
    "walkable": 800,
@@ -3739,6 +5588,12 @@
   },
   {
    "id": 90000000,
+   "minimap": {
+    "left": -1785,
+    "top": 349,
+    "width": 4471,
+    "height": 1563
+   },
    "width": 4286,
    "height": 1418,
    "walkable": 13880,
@@ -3750,6 +5605,12 @@
   },
   {
    "id": 90040000,
+   "minimap": {
+    "left": -745,
+    "top": -780,
+    "width": 1757,
+    "height": 1291
+   },
    "width": 1596,
    "height": 855,
    "walkable": 6548,
@@ -3761,6 +5622,12 @@
   },
   {
    "id": 90040001,
+   "minimap": {
+    "left": -1195,
+    "top": -2446,
+    "width": 2027,
+    "height": 2837
+   },
    "width": 1866,
    "height": 2402,
    "walkable": 15933,
@@ -3772,6 +5639,12 @@
   },
   {
    "id": 90040002,
+   "minimap": {
+    "left": -475,
+    "top": -1004,
+    "width": 3467,
+    "height": 1335
+   },
    "width": 3306,
    "height": 1080,
    "walkable": 9447,
@@ -3783,6 +5656,12 @@
   },
   {
    "id": 90040003,
+   "minimap": {
+    "left": -1015,
+    "top": -2257,
+    "width": 2567,
+    "height": 1988
+   },
    "width": 2410,
    "height": 1873,
    "walkable": 16862,
@@ -3794,6 +5673,12 @@
   },
   {
    "id": 90040004,
+   "minimap": {
+    "left": -745,
+    "top": -2492,
+    "width": 2297,
+    "height": 2883
+   },
    "width": 2140,
    "height": 2446,
    "walkable": 13652,
@@ -3805,6 +5690,12 @@
   },
   {
    "id": 90040010,
+   "minimap": {
+    "left": -1108,
+    "top": -988,
+    "width": 1946,
+    "height": 1332
+   },
    "width": 1946,
    "height": 1332,
    "walkable": 6766,
@@ -3816,6 +5707,12 @@
   },
   {
    "id": 90040011,
+   "minimap": {
+    "left": -1108,
+    "top": -1946,
+    "width": 3296,
+    "height": 2290
+   },
    "width": 3296,
    "height": 2290,
    "walkable": 12814,
@@ -3827,6 +5724,12 @@
   },
   {
    "id": 90040012,
+   "minimap": {
+    "left": -1108,
+    "top": -2126,
+    "width": 2936,
+    "height": 2470
+   },
    "width": 2936,
    "height": 2470,
    "walkable": 12215,
@@ -3838,6 +5741,12 @@
   },
   {
    "id": 90040013,
+   "minimap": {
+    "left": -1198,
+    "top": -2186,
+    "width": 3386,
+    "height": 2530
+   },
    "width": 3386,
    "height": 2530,
    "walkable": 14580,
@@ -3849,6 +5758,12 @@
   },
   {
    "id": 90040020,
+   "minimap": {
+    "left": -1183,
+    "top": -1195,
+    "width": 2276,
+    "height": 1370
+   },
    "width": 2276,
    "height": 1370,
    "walkable": 7549,
@@ -3860,6 +5775,12 @@
   },
   {
    "id": 90040021,
+   "minimap": {
+    "left": -1543,
+    "top": -1995,
+    "width": 2636,
+    "height": 2350
+   },
    "width": 2636,
    "height": 2350,
    "walkable": 15203,
@@ -3871,6 +5792,12 @@
   },
   {
    "id": 90040022,
+   "minimap": {
+    "left": -823,
+    "top": -2409,
+    "width": 3086,
+    "height": 2764
+   },
    "width": 3086,
    "height": 2764,
    "walkable": 18193,
@@ -3882,6 +5809,12 @@
   },
   {
    "id": 90040023,
+   "minimap": {
+    "left": -1183,
+    "top": -2415,
+    "width": 3086,
+    "height": 2770
+   },
    "width": 3086,
    "height": 2770,
    "walkable": 29899,
@@ -3893,6 +5826,12 @@
   },
   {
    "id": 90040101,
+   "minimap": {
+    "left": -1640,
+    "top": -249,
+    "width": 1838,
+    "height": 1774
+   },
    "width": 1856,
    "height": 1702,
    "walkable": 15632,
@@ -3904,6 +5843,12 @@
   },
   {
    "id": 90040102,
+   "minimap": {
+    "left": -2000,
+    "top": -789,
+    "width": 3008,
+    "height": 2344
+   },
    "width": 3026,
    "height": 2272,
    "walkable": 18324,
@@ -3915,6 +5860,12 @@
   },
   {
    "id": 90040103,
+   "minimap": {
+    "left": -2270,
+    "top": -1163,
+    "width": 3098,
+    "height": 3018
+   },
    "width": 3116,
    "height": 2644,
    "walkable": 23140,
@@ -3926,6 +5877,12 @@
   },
   {
    "id": 90040200,
+   "minimap": {
+    "left": -592,
+    "top": -2545,
+    "width": 2502,
+    "height": 2907
+   },
    "width": 2398,
    "height": 3080,
    "walkable": 22212,
@@ -3937,6 +5894,12 @@
   },
   {
    "id": 90040201,
+   "minimap": {
+    "left": -592,
+    "top": -2545,
+    "width": 2502,
+    "height": 2907
+   },
    "width": 2398,
    "height": 3080,
    "walkable": 22212,
@@ -3948,6 +5911,12 @@
   },
   {
    "id": 90040202,
+   "minimap": {
+    "left": -592,
+    "top": -2545,
+    "width": 2502,
+    "height": 2907
+   },
    "width": 2398,
    "height": 3080,
    "walkable": 22212,
@@ -3959,6 +5928,12 @@
   },
   {
    "id": 90040203,
+   "minimap": {
+    "left": -592,
+    "top": -2545,
+    "width": 2502,
+    "height": 2907
+   },
    "width": 2398,
    "height": 3080,
    "walkable": 22212,
@@ -3970,6 +5945,12 @@
   },
   {
    "id": 90050000,
+   "minimap": {
+    "left": -658,
+    "top": -326,
+    "width": 1406,
+    "height": 790
+   },
    "width": 1406,
    "height": 790,
    "walkable": 3334,
@@ -3981,6 +5962,12 @@
   },
   {
    "id": 90050001,
+   "minimap": {
+    "left": -748,
+    "top": -215,
+    "width": 1406,
+    "height": 679
+   },
    "width": 1406,
    "height": 679,
    "walkable": 2988,
@@ -3992,6 +5979,7 @@
   },
   {
    "id": 99999999,
+   "minimap": null,
    "width": 1498,
    "height": 460,
    "walkable": 438,
@@ -4003,6 +5991,7 @@
   },
   {
    "id": 900000000,
+   "minimap": null,
    "width": 778,
    "height": 550,
    "walkable": 3036,

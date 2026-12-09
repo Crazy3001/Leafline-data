@@ -3850,7 +3850,7 @@
   "category": "Equipment",
   "sub_category": "Hat",
   "stats": {
-   "reqLevel": 45,
+   "reqLevel": 48,
    "incPDD": 14,
    "incMDD": 34,
    "incSTR": 4,
@@ -3866,7 +3866,7 @@
   "category": "Equipment",
   "sub_category": "Hat",
   "stats": {
-   "reqLevel": 45,
+   "reqLevel": 48,
    "incPDD": 14,
    "incMDD": 34,
    "incINT": 4,
@@ -3882,7 +3882,7 @@
   "category": "Equipment",
   "sub_category": "Hat",
   "stats": {
-   "reqLevel": 45,
+   "reqLevel": 48,
    "incPDD": 14,
    "incMDD": 34,
    "incDEX": 4,
@@ -3898,7 +3898,7 @@
   "category": "Equipment",
   "sub_category": "Hat",
   "stats": {
-   "reqLevel": 45,
+   "reqLevel": 48,
    "incPDD": 14,
    "incMDD": 34,
    "incLUK": 4,
@@ -4066,6 +4066,20 @@
    "incMDD": 22,
    "incMMP": 15,
    "tuc": 7
+  },
+  "price": 1
+ },
+ {
+  "id": 1003002,
+  "name": "Rudolph's Horn",
+  "category": "Equipment",
+  "sub_category": "Hat",
+  "stats": {
+   "reqLevel": 10,
+   "incPDD": 15,
+   "incACC": 2,
+   "tuc": 7,
+   "only": 1
   },
   "price": 1
  },
@@ -10548,7 +10562,7 @@
  },
  {
   "id": 1060041,
-  "name": "Silver / Black Stealer Pants",
+  "name": "Silver Black Stealer Pants",
   "category": "Equipment",
   "sub_category": "Bottom",
   "stats": {
@@ -18458,6 +18472,22 @@
   ]
  },
  {
+  "id": 1092023,
+  "name": "Manhole Cover",
+  "category": "Equipment",
+  "sub_category": "Shield",
+  "stats": {
+   "reqLevel": 30,
+   "incPDD": 56,
+   "tuc": 7
+  },
+  "price": 6000,
+  "req_classes": [
+   "Warrior",
+   "Thief"
+  ]
+ },
+ {
   "id": 1102000,
   "name": "Old Raggedy Cape",
   "category": "Equipment",
@@ -19572,6 +19602,28 @@
   }
  },
  {
+  "id": 1312013,
+  "name": "Kaiser",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 90,
+   "reqDEX": 40,
+   "incPAD": 65,
+   "tuc": 7,
+   "attackSpeed": 5
+  },
+  "price": 11500,
+  "req_classes": [
+   "Warrior"
+  ],
+  "weapon": {
+   "type": "1H Axe",
+   "after_image": "swordOL"
+  }
+ },
+ {
   "id": 1322000,
   "name": "Wooden Club",
   "category": "Equipment",
@@ -20104,6 +20156,28 @@
    "attackSpeed": 4
   },
   "price": 15500,
+  "weapon": {
+   "type": "1H Blunt Weapon",
+   "after_image": "mace"
+  }
+ },
+ {
+  "id": 1322027,
+  "name": "Iron Truncheon",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 90,
+   "reqDEX": 40,
+   "incPAD": 64,
+   "tuc": 7,
+   "attackSpeed": 5
+  },
+  "price": 11500,
+  "req_classes": [
+   "Warrior"
+  ],
   "weapon": {
    "type": "1H Blunt Weapon",
    "after_image": "mace"
@@ -21570,6 +21644,28 @@
   }
  },
  {
+  "id": 1412010,
+  "name": "Bardiche",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 95,
+   "reqDEX": 45,
+   "incPAD": 65,
+   "tuc": 7,
+   "attackSpeed": 5
+  },
+  "price": 14000,
+  "req_classes": [
+   "Warrior"
+  ],
+  "weapon": {
+   "type": "2H Axe",
+   "after_image": "axe"
+  }
+ },
+ {
   "id": 1422000,
   "name": "Wooden Mallet",
   "category": "Equipment",
@@ -21792,6 +21888,28 @@
   }
  },
  {
+  "id": 1422010,
+  "name": "Spiked Mace",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 95,
+   "reqDEX": 45,
+   "incPAD": 67,
+   "tuc": 7,
+   "attackSpeed": 6
+  },
+  "price": 14000,
+  "req_classes": [
+   "Warrior"
+  ],
+  "weapon": {
+   "type": "2H Blunt Weapon",
+   "after_image": "axe"
+  }
+ },
+ {
   "id": 1432000,
   "name": "Spear",
   "category": "Equipment",
@@ -22002,6 +22120,28 @@
    "attackSpeed": 6
   },
   "price": 14000,
+  "weapon": {
+   "type": "Spear",
+   "after_image": "spear"
+  }
+ },
+ {
+  "id": 1432010,
+  "name": "Heavenpiercer",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 95,
+   "reqDEX": 45,
+   "incPAD": 67,
+   "tuc": 7,
+   "attackSpeed": 7
+  },
+  "price": 14000,
+  "req_classes": [
+   "Warrior"
+  ],
   "weapon": {
    "type": "Spear",
    "after_image": "spear"
@@ -22302,6 +22442,78 @@
   }
  },
  {
+  "id": 1442013,
+  "name": "Ascetic Path",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 45,
+   "reqSTR": 95,
+   "reqDEX": 45,
+   "incPAD": 70,
+   "tuc": 7,
+   "attackSpeed": 8
+  },
+  "price": 14000,
+  "req_classes": [
+   "Warrior"
+  ],
+  "weapon": {
+   "type": "Polearm",
+   "after_image": "poleArm"
+  }
+ },
+ {
+  "id": 1442014,
+  "name": "Sky Snowboard",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "incPAD": 18,
+   "tuc": 7,
+   "attackSpeed": 6
+  },
+  "price": 1,
+  "weapon": {
+   "type": "Polearm",
+   "after_image": "poleArm"
+  }
+ },
+ {
+  "id": 1442015,
+  "name": "Aqua Snowboard",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 12,
+   "incPAD": 30,
+   "tuc": 7,
+   "attackSpeed": 6
+  },
+  "price": 1,
+  "weapon": {
+   "type": "Polearm",
+   "after_image": "poleArm"
+  }
+ },
+ {
+  "id": 1442016,
+  "name": "Silver Snowboard",
+  "category": "Equipment",
+  "sub_category": "Weapon",
+  "stats": {
+   "reqLevel": 24,
+   "incPAD": 42,
+   "tuc": 7,
+   "attackSpeed": 6
+  },
+  "price": 1,
+  "weapon": {
+   "type": "Polearm",
+   "after_image": "poleArm"
+  }
+ },
+ {
   "id": 1452000,
   "name": "War Bow",
   "category": "Equipment",
@@ -22320,7 +22532,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22343,7 +22555,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22366,7 +22578,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22389,7 +22601,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22413,7 +22625,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22436,7 +22648,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22459,7 +22671,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22482,7 +22694,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22504,7 +22716,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22527,7 +22739,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22550,7 +22762,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22574,7 +22786,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22598,7 +22810,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -22621,7 +22833,7 @@
   ],
   "weapon": {
    "type": "Bow",
-   "after_image": "swordTS"
+   "after_image": "bow"
   }
  },
  {
@@ -23831,6 +24043,19 @@
   }
  },
  {
+  "id": 2002015,
+  "name": "Blessing of the Shining Flower",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "price": 100,
+  "spec": {
+   "speed": 25,
+   "time": 15000,
+   "hpR": 35,
+   "mpR": 35
+  }
+ },
+ {
   "id": 2010000,
   "name": "Roger's Apple",
   "category": "Consumable",
@@ -24225,7 +24450,8 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 100
+   "slotMax": 100,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24238,7 +24464,8 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 100
+   "slotMax": 100,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24252,7 +24479,8 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 100
+   "slotMax": 100,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24266,7 +24494,8 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 3000
+   "slotMax": 3000,
+   "timeLimited": 1
   },
   "price": 100,
   "spec": {
@@ -24283,7 +24512,8 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 3000,
-   "useCooldown": 30
+   "useCooldown": 30,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24297,7 +24527,8 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 3000,
-   "useCooldown": 30
+   "useCooldown": 30,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24310,7 +24541,8 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 3000
+   "slotMax": 3000,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
@@ -24324,12 +24556,175 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 3000
+   "slotMax": 3000,
+   "timeLimited": 1
   },
   "price": 1,
   "spec": {
    "mad": 30,
    "time": 300000
+  }
+ },
+ {
+  "id": 2020032,
+  "name": "Hot Chocolate",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "hp": 100
+  }
+ },
+ {
+  "id": 2020033,
+  "name": "Christmas Candy",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "mp": 100
+  }
+ },
+ {
+  "id": 2020034,
+  "name": "Gingerbread Man Cookie",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "hp": 200
+  }
+ },
+ {
+  "id": 2020035,
+  "name": "Gingerbread Woman Cookie",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "mp": 200
+  }
+ },
+ {
+  "id": 2020036,
+  "name": "Maplemas Ham",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "pad": 15,
+   "mad": 15,
+   "time": 600000
+  }
+ },
+ {
+  "id": 2020037,
+  "name": "Snow Cake Piece",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "hp": 200,
+   "mp": 200
+  }
+ },
+ {
+  "id": 2020038,
+  "name": "Hot Coffee",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "mp": 100
+  }
+ },
+ {
+  "id": 2020039,
+  "name": "Amazing Hot Chocolate",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "hp": 200,
+   "mp": 200
+  }
+ },
+ {
+  "id": 2020040,
+  "name": "Roasted Chestnut",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "pad": 15,
+   "time": 600000
+  }
+ },
+ {
+  "id": 2020041,
+  "name": "Roasted Sweet Potato",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "mad": 15,
+   "time": 600000
+  }
+ },
+ {
+  "id": 2020042,
+  "name": "Alaskan Ice Candy",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 3000,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "pdd": 50,
+   "mdd": 50,
+   "time": 600000
   }
  },
  {
@@ -24358,9 +24753,6 @@
   "name": "Cider",
   "category": "Consumable",
   "sub_category": "Consume",
-  "stats": {
-   "slotMax": 1
-  },
   "price": 1,
   "spec": {
    "acc": -5,
@@ -24408,6 +24800,21 @@
    "time": 3600000,
    "pad": 50,
    "mad": 50
+  }
+ },
+ {
+  "id": 2023003,
+  "name": "Happy New Year! Buff",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "pad": 27,
+   "mad": 27,
+   "time": 600000
   }
  },
  {
@@ -28132,7 +28539,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 500,
-   "unitPrice": 0.3,
+   "unitPrice": 0.5,
    "incPAD": 15,
    "reqLevel": 10
   },
@@ -28145,7 +28552,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 500,
-   "unitPrice": 0.4,
+   "unitPrice": 0.7,
    "incPAD": 17,
    "reqLevel": 10
   },
@@ -28158,7 +28565,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 700,
-   "unitPrice": 0.5,
+   "unitPrice": 1.0,
    "incPAD": 19,
    "reqLevel": 10
   },
@@ -28171,7 +28578,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 700,
-   "unitPrice": 0.6,
+   "unitPrice": 1.2,
    "incPAD": 21,
    "reqLevel": 10
   },
@@ -28184,7 +28591,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 1000,
-   "unitPrice": 0.7,
+   "unitPrice": 1.5,
    "incPAD": 23,
    "reqLevel": 10
   },
@@ -28197,7 +28604,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 1000,
-   "unitPrice": 0.8,
+   "unitPrice": 1.8,
    "incPAD": 25,
    "reqLevel": 10
   },
@@ -28210,7 +28617,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 800,
-   "unitPrice": 0.9,
+   "unitPrice": 2.2,
    "incPAD": 27,
    "reqLevel": 10
   },
@@ -28223,7 +28630,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 800,
-   "unitPrice": 1.0,
+   "unitPrice": 2.5,
    "incPAD": 29,
    "reqLevel": 10
   },
@@ -28236,7 +28643,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 800,
-   "unitPrice": 1.0,
+   "unitPrice": 0.7,
    "incPAD": 17,
    "reqLevel": 10
   },
@@ -28262,7 +28669,7 @@
   "sub_category": "Consume",
   "stats": {
    "slotMax": 800,
-   "unitPrice": 1.0,
+   "unitPrice": 1.2,
    "incPAD": 21,
    "reqLevel": 10
   },
@@ -28578,8 +28985,7 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 200,
-   "tradeBlock": 1
+   "slotMax": 200
   },
   "spec": {
    "hp": 50,
@@ -28593,8 +28999,7 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 200,
-   "tradeBlock": 1
+   "slotMax": 200
   },
   "spec": {
    "hp": 100,
@@ -28608,8 +29013,7 @@
   "category": "Consumable",
   "sub_category": "Consume",
   "stats": {
-   "slotMax": 200,
-   "tradeBlock": 1
+   "slotMax": 200
   },
   "spec": {
    "hp": 150,
@@ -28634,6 +29038,33 @@
    "time": 600000,
    "morph": 4
   }
+ },
+ {
+  "id": 2210008,
+  "name": "Snowman Transformation",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 100,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "hp": 50,
+   "time": 600000,
+   "morph": 6
+  }
+ },
+ {
+  "id": 2270000,
+  "name": "Cliff's Magic Cane",
+  "category": "Consumable",
+  "stats": {
+   "tradeBlock": 1,
+   "notSale": 1,
+   "only": 1
+  },
+  "price": 1
  },
  {
   "id": 2375000,
@@ -29717,6 +30148,168 @@
   }
  },
  {
+  "id": 2430069,
+  "name": "Winter Box",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 999,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430069",
+   "npc": 900028
+  }
+ },
+ {
+  "id": 2430070,
+  "name": "Maplemas Furniture Box",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 999,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430070",
+   "npc": 900025
+  }
+ },
+ {
+  "id": 2430071,
+  "name": "Maple Claws' Gift Box",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 999,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430071",
+   "npc": 900029
+  }
+ },
+ {
+  "id": 2430072,
+  "name": "Mysterious Love Letter",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 100,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430072",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430073,
+  "name": "Small Firework",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 100,
+   "timeLimited": 1,
+   "useCooldown": 30
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430073",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430074,
+  "name": "Big Firework",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "notSale": 1,
+   "slotMax": 100,
+   "timeLimited": 1,
+   "useCooldown": 30
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430074",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430075,
+  "name": "Green Christmas Recharger Chair Exchange Coupon",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 1,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430075",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430076,
+  "name": "Red Christmas Recharger Chair Exchange Coupon",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 1,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430076",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430077,
+  "name": "Christmas Tree Exchange Coupon",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 1,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430077",
+   "npc": 9010000
+  }
+ },
+ {
+  "id": 2430078,
+  "name": "Snowman Exchange Coupon",
+  "category": "Consumable",
+  "sub_category": "Consume",
+  "stats": {
+   "slotMax": 1,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1,
+  "spec": {
+   "script": "consume_2430078",
+   "npc": 9010000
+  }
+ },
+ {
   "id": 2450000,
   "name": "1.5x EXP Coupon (15 min)",
   "category": "Consumable",
@@ -30622,6 +31215,76 @@
  {
   "id": 3000090,
   "name": "Pumpkin Harvest Wagon",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000091,
+  "name": "Conch Shell Ceiling Lamp",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 500
+ },
+ {
+  "id": 3000092,
+  "name": "Maplemas Wooden Doll (Santa)",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000093,
+  "name": "Maplemas Wooden Doll (Reindeer)",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000094,
+  "name": "Maplemas Wooden Doll (Snowman)",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000095,
+  "name": "Potted Poinsettia",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000096,
+  "name": "Winter Snow Globe",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000097,
+  "name": "Maplemas Tree Garland",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000098,
+  "name": "Checkered Rocker",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000099,
+  "name": "Maplemas Chandelier",
+  "category": "Setup",
+  "sub_category": "Install",
+  "price": 10
+ },
+ {
+  "id": 3000100,
+  "name": "Maplemas Light Bulb Tree",
   "category": "Setup",
   "sub_category": "Install",
   "price": 10
@@ -31641,7 +32304,7 @@
  },
  {
   "id": 3991001,
-  "name": "Red \"C\"",
+  "name": "Red \"B\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31651,7 +32314,7 @@
  },
  {
   "id": 3991002,
-  "name": "Red \"E\"",
+  "name": "Red \"C\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31661,7 +32324,7 @@
  },
  {
   "id": 3991003,
-  "name": "Red \"H\"",
+  "name": "Red \"D\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31671,7 +32334,7 @@
  },
  {
   "id": 3991004,
-  "name": "Red \"I\"",
+  "name": "Red \"E\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31681,7 +32344,7 @@
  },
  {
   "id": 3991005,
-  "name": "Red \"M\"",
+  "name": "Red \"F\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31691,7 +32354,7 @@
  },
  {
   "id": 3991006,
-  "name": "Red \"P\"",
+  "name": "Red \"G\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31701,7 +32364,7 @@
  },
  {
   "id": 3991007,
-  "name": "Red \"R\"",
+  "name": "Red \"H\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31711,7 +32374,7 @@
  },
  {
   "id": 3991008,
-  "name": "Red \"S\"",
+  "name": "Red \"I\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31721,7 +32384,7 @@
  },
  {
   "id": 3991009,
-  "name": "Red \"T\"",
+  "name": "Red \"J\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31731,7 +32394,7 @@
  },
  {
   "id": 3991010,
-  "name": "Red \"X\"",
+  "name": "Red \"K\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31741,7 +32404,7 @@
  },
  {
   "id": 3991011,
-  "name": "Red \"Y\"",
+  "name": "Red \"L\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31751,7 +32414,7 @@
  },
  {
   "id": 3991012,
-  "name": "Green \"A\"",
+  "name": "Red \"M\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31761,7 +32424,7 @@
  },
  {
   "id": 3991013,
-  "name": "Green \"C\"",
+  "name": "Red \"N\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31771,7 +32434,7 @@
  },
  {
   "id": 3991014,
-  "name": "Green \"E\"",
+  "name": "Red \"O\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31781,7 +32444,7 @@
  },
  {
   "id": 3991015,
-  "name": "Green \"H\"",
+  "name": "Red \"P\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31791,7 +32454,7 @@
  },
  {
   "id": 3991016,
-  "name": "Green \"I\"",
+  "name": "Red \"Q\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31801,7 +32464,7 @@
  },
  {
   "id": 3991017,
-  "name": "Green \"M\"",
+  "name": "Red \"R\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31811,7 +32474,7 @@
  },
  {
   "id": 3991018,
-  "name": "Green \"P\"",
+  "name": "Red \"S\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31821,7 +32484,7 @@
  },
  {
   "id": 3991019,
-  "name": "Green \"R\"",
+  "name": "Red \"T\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31831,7 +32494,7 @@
  },
  {
   "id": 3991020,
-  "name": "Green \"S\"",
+  "name": "Red \"U\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31841,7 +32504,7 @@
  },
  {
   "id": 3991021,
-  "name": "Green \"T\"",
+  "name": "Red \"V\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31851,7 +32514,7 @@
  },
  {
   "id": 3991022,
-  "name": "Green \"X\"",
+  "name": "Red \"W\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -31861,7 +32524,287 @@
  },
  {
   "id": 3991023,
+  "name": "Red \"X\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991024,
+  "name": "Red \"Y\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991025,
+  "name": "Red \"Z\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991026,
+  "name": "Green \"A\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991027,
+  "name": "Green \"B\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991028,
+  "name": "Green \"C\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991029,
+  "name": "Green \"D\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991030,
+  "name": "Green \"E\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991031,
+  "name": "Green \"F\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991032,
+  "name": "Green \"G\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991033,
+  "name": "Green \"H\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991034,
+  "name": "Green \"I\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991035,
+  "name": "Green \"J\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991036,
+  "name": "Green \"K\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991037,
+  "name": "Green \"L\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991038,
+  "name": "Green \"M\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991039,
+  "name": "Green \"N\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991040,
+  "name": "Green \"O\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991041,
+  "name": "Green \"P\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991042,
+  "name": "Green \"Q\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991043,
+  "name": "Green \"R\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991044,
+  "name": "Green \"S\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991045,
+  "name": "Green \"T\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991046,
+  "name": "Green \"U\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991047,
+  "name": "Green \"V\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991048,
+  "name": "Green \"W\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991049,
+  "name": "Green \"X\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991050,
   "name": "Green \"Y\"",
+  "category": "Setup",
+  "sub_category": "Install",
+  "stats": {
+   "slotMax": 100
+  },
+  "price": 50
+ },
+ {
+  "id": 3991051,
+  "name": "Green \"Z\"",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -32131,7 +33074,7 @@
  },
  {
   "id": 3992026,
-  "name": "Christmas wreath",
+  "name": "Maplemas Wreath",
   "category": "Setup",
   "sub_category": "Install",
   "stats": {
@@ -36160,6 +37103,186 @@
   "price": 1
  },
  {
+  "id": 4031152,
+  "name": "Overdue Storybook",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031153,
+  "name": "Faded Spell Scroll",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031154,
+  "name": "Codex Page",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031160,
+  "name": "Sea Lark Recipe Card",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031161,
+  "name": "K&B Chowder Sample",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031162,
+  "name": "Rael's Spice Note",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031163,
+  "name": "Chef's Letter",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031170,
+  "name": "Life-Touched Kindling",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031171,
+  "name": "Shane's Stew Recipe",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031172,
+  "name": "Estelle's Spicy Mushroom Sauce",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031180,
+  "name": "Worn Leather Bracer",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031181,
+  "name": "Kirdan's Unsent Letter",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031182,
+  "name": "Crested Leather Bracer",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031185,
+  "name": "Parade Invitation",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031186,
+  "name": "Natalie's Spare Glasses",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031187,
+  "name": "Jenny's Storage Ticket",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031188,
+  "name": "Blackened Bluebell",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031189,
+  "name": "Glowing Pollen",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1
+  },
+  "price": 1
+ },
+ {
   "id": 4031250,
   "name": "Glowspore Ward",
   "category": "Etc",
@@ -36167,6 +37290,78 @@
   "stats": {
    "quest": 1,
    "slotMax": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031251,
+  "name": "Tamed Rudolph",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1,
+   "tradeBlock": 1,
+   "notSale": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031252,
+  "name": "Torr's Antlers",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "quest": 1,
+   "tradeBlock": 1,
+   "notSale": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031253,
+  "name": "Delicious Snowball",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "slotMax": 999,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031254,
+  "name": "Magic Christmas Socks",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "slotMax": 999,
+   "notSale": 1,
+   "timeLimited": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031255,
+  "name": "Cliff's Gift Box",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "slotMax": 1,
+   "quest": 1,
+   "notSale": 1
+  },
+  "price": 1
+ },
+ {
+  "id": 4031256,
+  "name": "Red-Nose Gift Box",
+  "category": "Etc",
+  "sub_category": "Etc",
+  "stats": {
+   "slotMax": 100,
+   "notSale": 1,
+   "timeLimited": 1
   },
   "price": 1
  },

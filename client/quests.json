@@ -4,8 +4,8 @@
  "source": {
   "wz_version": 779,
   "files": {
-   "Quest/QuestData/QuestData_000.wz": "bc9b875d41786133780dcf53bef7c3046a75c6a9781019f4c79070dd447903ce",
-   "String/String_000.wz": "697ea3472124b4a8b9fe685d589be92413d6530928d4e83d5d9fa121f4850ebe"
+   "Quest/QuestData/QuestData_000.wz": "73e0a18c8a8b147e082b5aab8a8d613e2e8946106d931de58206f97271d0b42c",
+   "String/String_000.wz": "0015721a61d8b32e55a58f520e640cfeae5ef771aab3ccc93562c7664cc09c24"
   }
  },
  "quests": [
@@ -334,6 +334,24 @@
    "level_to_start": 8
   },
   {
+   "id": 10012,
+   "giver": 115,
+   "turn_in": 106,
+   "level_to_start": 11
+  },
+  {
+   "id": 10013,
+   "giver": 107,
+   "turn_in": 221,
+   "level_to_start": 11
+  },
+  {
+   "id": 10014,
+   "giver": 221,
+   "turn_in": 115,
+   "level_to_start": 11
+  },
+  {
    "id": 10100,
    "giver": 203,
    "turn_in": 203,
@@ -520,6 +538,36 @@
    "level_to_start": 20
   },
   {
+   "id": 10131,
+   "giver": 240,
+   "turn_in": 222,
+   "level_to_start": 29
+  },
+  {
+   "id": 10132,
+   "giver": 223,
+   "turn_in": 215,
+   "level_to_start": 29
+  },
+  {
+   "id": 10133,
+   "giver": 215,
+   "turn_in": 214,
+   "level_to_start": 29
+  },
+  {
+   "id": 10134,
+   "giver": 214,
+   "turn_in": 240,
+   "level_to_start": 29
+  },
+  {
+   "id": 10135,
+   "giver": 240,
+   "turn_in": 219,
+   "level_to_start": 29
+  },
+  {
    "id": 10200,
    "giver": 304,
    "turn_in": 304,
@@ -632,6 +680,60 @@
    "giver": 313,
    "turn_in": 326,
    "level_to_start": 28
+  },
+  {
+   "id": 10219,
+   "giver": 326,
+   "turn_in": 326,
+   "level_to_start": 33
+  },
+  {
+   "id": 10220,
+   "giver": 327,
+   "turn_in": 327,
+   "level_to_start": 33
+  },
+  {
+   "id": 10221,
+   "giver": 328,
+   "turn_in": 328,
+   "level_to_start": 33
+  },
+  {
+   "id": 10222,
+   "giver": 327,
+   "turn_in": 327,
+   "level_to_start": 33
+  },
+  {
+   "id": 10223,
+   "giver": 328,
+   "turn_in": 328,
+   "level_to_start": 33
+  },
+  {
+   "id": 10224,
+   "giver": 317,
+   "turn_in": 317,
+   "level_to_start": 18
+  },
+  {
+   "id": 10225,
+   "giver": 317,
+   "turn_in": 306,
+   "level_to_start": 18
+  },
+  {
+   "id": 10226,
+   "giver": 306,
+   "turn_in": 300,
+   "level_to_start": 22
+  },
+  {
+   "id": 10227,
+   "giver": 300,
+   "turn_in": 306,
+   "level_to_start": 22
   },
   {
    "id": 10300,
@@ -1088,6 +1190,18 @@
    "level_to_start": 49
   },
   {
+   "id": 10605,
+   "giver": 800101,
+   "turn_in": 800101,
+   "level_to_start": 41
+  },
+  {
+   "id": 10606,
+   "giver": 701,
+   "turn_in": 701,
+   "level_to_start": 41
+  },
+  {
    "id": 10607,
    "giver": 313,
    "turn_in": 313,
@@ -1284,6 +1398,66 @@
    "giver": 802,
    "turn_in": 802,
    "level_to_start": 37
+  },
+  {
+   "id": 10704,
+   "giver": 115,
+   "turn_in": 805,
+   "level_to_start": 37
+  },
+  {
+   "id": 10705,
+   "giver": 805,
+   "turn_in": 805,
+   "level_to_start": 37
+  },
+  {
+   "id": 10706,
+   "giver": 804,
+   "turn_in": 106,
+   "level_to_start": 37
+  },
+  {
+   "id": 10707,
+   "giver": 106,
+   "turn_in": 806,
+   "level_to_start": 37
+  },
+  {
+   "id": 10708,
+   "giver": 806,
+   "turn_in": 802,
+   "level_to_start": 37
+  },
+  {
+   "id": 10709,
+   "giver": 802,
+   "turn_in": 802,
+   "level_to_start": 49
+  },
+  {
+   "id": 10710,
+   "giver": 802,
+   "turn_in": 802,
+   "level_to_start": 49
+  },
+  {
+   "id": 10711,
+   "giver": 802,
+   "turn_in": 802,
+   "level_to_start": 49
+  },
+  {
+   "id": 10712,
+   "giver": 803,
+   "turn_in": 803,
+   "level_to_start": 49
+  },
+  {
+   "id": 10713,
+   "giver": 804,
+   "turn_in": 804,
+   "level_to_start": 49
   },
   {
    "id": 10800,
@@ -1635,6 +1809,12 @@
    "level_to_start": 13
   },
   {
+   "id": 80031,
+   "giver": 101,
+   "turn_in": 113,
+   "level_to_start": 25
+  },
+  {
    "id": 500000,
    "giver": 304,
    "turn_in": 304,
@@ -1749,6 +1929,104 @@
    "opens": "2026-11-18T16:00",
    "closes": "2026-12-16T23:59",
    "starts_itself": true
+  },
+  {
+   "id": 500018,
+   "giver": 900017,
+   "turn_in": 900017,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500019,
+   "giver": 900021,
+   "turn_in": 900021,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500020,
+   "giver": 900017,
+   "turn_in": 900025,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500021,
+   "giver": 900025,
+   "turn_in": 900025,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500022,
+   "giver": 900020,
+   "turn_in": 900020,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500023,
+   "giver": 900025,
+   "turn_in": 900025,
+   "level_to_start": 10,
+   "level_to_finish": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500024,
+   "turn_in": 900025,
+   "level_to_start": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-06T00:00"
+  },
+  {
+   "id": 500025,
+   "giver": 900025,
+   "turn_in": 900025,
+   "level_to_start": 10,
+   "level_to_finish": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500026,
+   "giver": 900029,
+   "turn_in": 900029,
+   "level_to_start": 10,
+   "level_to_finish": 10,
+   "opens": "2026-12-09T16:00",
+   "closes": "2027-01-05T23:59"
+  },
+  {
+   "id": 500028,
+   "giver": 900028,
+   "turn_in": 900028,
+   "level_to_start": 10,
+   "opens": "2027-01-06T00:00",
+   "closes": "2027-01-19T23:59"
+  },
+  {
+   "id": 500029,
+   "turn_in": 900028,
+   "level_to_start": 10,
+   "opens": "2027-01-06T00:00",
+   "closes": "2027-01-20T00:00"
+  },
+  {
+   "id": 500030,
+   "giver": 9010000,
+   "turn_in": 9010000,
+   "level_to_start": 10,
+   "level_to_finish": 10,
+   "opens": "2026-12-31T00:00",
+   "closes": "2027-01-02T00:00"
   },
   {
    "id": 506000,

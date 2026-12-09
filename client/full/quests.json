@@ -723,6 +723,142 @@
   ]
  },
  {
+  "id": 10012,
+  "name": "A Quiet Watch",
+  "region": "Lith Harbor",
+  "area": 11,
+  "npc_id": 115,
+  "level_min": 11,
+  "chain": "A Hero's Welcome",
+  "requirements": [
+   {
+    "type": "item",
+    "id": 4000008,
+    "count": 15
+   },
+   {
+    "type": "item",
+    "id": 4000009,
+    "count": 10
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 252
+   },
+   {
+    "type": "money",
+    "value": 380
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2010003,
+    "count": 10
+   }
+  ]
+ },
+ {
+  "id": 10013,
+  "name": "The Unsent Letter",
+  "region": "Lith Harbor",
+  "area": 11,
+  "npc_id": 107,
+  "level_min": 11,
+  "chain": "A Hero's Welcome",
+  "next_quest_id": 10014,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10012,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031180,
+    "count": 1
+   },
+   {
+    "type": "item",
+    "id": 4031181,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 176
+   },
+   {
+    "type": "money",
+    "value": 266
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2030001,
+    "count": 2
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031180,
+    "count": 1
+   },
+   {
+    "type": "item",
+    "id": 4031181,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10014,
+  "name": "Athena's Arrowhead",
+  "region": "Lith Harbor",
+  "area": 11,
+  "npc_id": 221,
+  "level_min": 11,
+  "chain": "A Hero's Welcome",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10013,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031182,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 176
+   },
+   {
+    "type": "money",
+    "value": 266
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002004,
+    "count": 3
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031182,
+    "count": 1
+   }
+  ]
+ },
+ {
   "id": 1002,
   "name": "Roger's Apple",
   "region": "Maple Island",
@@ -2495,6 +2631,210 @@
   ]
  },
  {
+  "id": 10131,
+  "name": "Jenny's Big Show",
+  "region": "Henesys",
+  "area": 12,
+  "npc_id": 240,
+  "level_min": 29,
+  "chain": "Jenny's Big Show",
+  "requirements": [
+   {
+    "type": "item",
+    "id": 4031185,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 3101
+   },
+   {
+    "type": "money",
+    "value": 644
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002004,
+    "count": 5
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031185,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10132,
+  "name": "Prizes, Please!",
+  "region": "Henesys",
+  "area": 12,
+  "npc_id": 223,
+  "level_min": 29,
+  "chain": "Jenny's Big Show",
+  "next_quest_id": 10133,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10131,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4000025,
+    "count": 30
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 4430
+   },
+   {
+    "type": "money",
+    "value": 921
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020000,
+    "count": 20
+   }
+  ]
+ },
+ {
+  "id": 10133,
+  "name": "A Judge Who Can't See",
+  "region": "Henesys",
+  "area": 12,
+  "npc_id": 215,
+  "level_min": 29,
+  "chain": "Jenny's Big Show",
+  "next_quest_id": 10134,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10132,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031186,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 3101
+   },
+   {
+    "type": "money",
+    "value": 644
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020003,
+    "count": 20
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031186,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10134,
+  "name": "Stored Under \"NOT JENNY\"",
+  "region": "Henesys",
+  "area": 12,
+  "npc_id": 214,
+  "level_min": 29,
+  "chain": "Jenny's Big Show",
+  "next_quest_id": 10135,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10133,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031187,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 3101
+   },
+   {
+    "type": "money",
+    "value": 644
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2030000,
+    "count": 5
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031187,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10135,
+  "name": "Chew Toys for the Winners",
+  "region": "Henesys",
+  "area": 12,
+  "npc_id": 240,
+  "level_min": 29,
+  "chain": "Jenny's Big Show",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10134,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4000021,
+    "count": 40
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 4430
+   },
+   {
+    "type": "money",
+    "value": 921
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2040601,
+    "count": 1
+   }
+  ]
+ },
+ {
   "id": 1014,
   "name": "Rain's Maple Quiz 2",
   "region": "Maple Island",
@@ -3639,6 +3979,382 @@
    {
     "type": "item",
     "id": 4031136,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10219,
+  "name": "Overdue Storybooks",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 326,
+  "level_min": 33,
+  "chain": "The Circulation Desk",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10218,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031152,
+    "count": 20
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 6140
+   },
+   {
+    "type": "money",
+    "value": 1053
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002004,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10220,
+  "name": "The Faded Scrolls",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 327,
+  "level_min": 33,
+  "chain": "The Circulation Desk",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10218,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031153,
+    "count": 20
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 6140
+   },
+   {
+    "type": "money",
+    "value": 1053
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002003,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10221,
+  "name": "The Missing Codex",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 328,
+  "level_min": 33,
+  "chain": "The Circulation Desk",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10218,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031154,
+    "count": 20
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 6140
+   },
+   {
+    "type": "money",
+    "value": 1053
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002002,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10222,
+  "name": "Bound by Thread",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 327,
+  "level_min": 33,
+  "chain": "The Circulation Desk",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10218,
+    "state": 2
+   },
+   {
+    "type": "quest",
+    "id": 10220,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4003007,
+    "count": 30
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 6140
+   },
+   {
+    "type": "money",
+    "value": 1053
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002001,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10223,
+  "name": "A Cover for the Codex",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 328,
+  "level_min": 33,
+  "chain": "The Circulation Desk",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10218,
+    "state": 2
+   },
+   {
+    "type": "quest",
+    "id": 10221,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4003006,
+    "count": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 6140
+   },
+   {
+    "type": "money",
+    "value": 1053
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002000,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10224,
+  "name": "Axes in the North Forest",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 317,
+  "level_min": 18,
+  "chain": "Mar's Forest Watch",
+  "next_quest_id": 10225,
+  "requirements": [
+   {
+    "type": "mob",
+    "id": 15,
+    "count": 25
+   },
+   {
+    "type": "item",
+    "id": 4000015,
+    "count": 10
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 1170
+   },
+   {
+    "type": "money",
+    "value": 585
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2120000,
+    "count": 10
+   }
+  ]
+ },
+ {
+  "id": 10225,
+  "name": "Kindling for the Stewpot",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 317,
+  "level_min": 18,
+  "chain": "Mar's Forest Watch",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10224,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031170,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 819
+   },
+   {
+    "type": "money",
+    "value": 409
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020000,
+    "count": 15
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031170,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10226,
+  "name": "A Stew With a Kick",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 306,
+  "level_min": 22,
+  "chain": "Shane's Spicy Stew",
+  "next_quest_id": 10227,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10225,
+    "state": 2
+   },
+   {
+    "type": "mob",
+    "id": 19,
+    "count": 30
+   },
+   {
+    "type": "item",
+    "id": 4000019,
+    "count": 15
+   },
+   {
+    "type": "item",
+    "id": 4031171,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 2140
+   },
+   {
+    "type": "money",
+    "value": 716
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2010005,
+    "count": 10
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031171,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10227,
+  "name": "Hot Off the Field",
+  "region": "Ellinia",
+  "area": 13,
+  "npc_id": 300,
+  "level_min": 22,
+  "chain": "Shane's Spicy Stew",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10226,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031172,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 1498
+   },
+   {
+    "type": "money",
+    "value": 501
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 1032003,
+    "count": 1
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031172,
     "count": 1
    }
   ]
@@ -7218,6 +7934,83 @@
   ]
  },
  {
+  "id": 10605,
+  "name": "Light for the Road",
+  "region": "Forgotten Hollow",
+  "area": 17,
+  "npc_id": 800101,
+  "level_min": 41,
+  "chain": "Light for the Road",
+  "requirements": [
+   {
+    "type": "item",
+    "id": 4031189,
+    "count": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 8670
+   },
+   {
+    "type": "money",
+    "value": 1301
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2002004,
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": 10606,
+  "name": "The Road Home",
+  "region": "Forgotten Hollow",
+  "area": 17,
+  "npc_id": 701,
+  "level_min": 41,
+  "chain": "The Road Home",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10605,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031188,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 8670
+   },
+   {
+    "type": "money",
+    "value": 1301
+   },
+   {
+    "type": "item",
+    "guaranteed": false,
+    "id": 2040318,
+    "count": 1,
+    "prop": 1
+   },
+   {
+    "type": "item",
+    "guaranteed": false,
+    "id": 2040322,
+    "count": 1,
+    "prop": 1
+   }
+  ]
+ },
+ {
   "id": 10607,
   "name": "The Roots of Regret",
   "region": "Forgotten Hollow",
@@ -8082,7 +8875,7 @@
  },
  {
   "id": 10629,
-  "name": "The Girl on the Rooftop",
+  "name": "The Girl Outside the Salon",
   "region": "Forgotten Hollow",
   "area": 17,
   "npc_id": 437,
@@ -8769,8 +9562,406 @@
   ]
  },
  {
+  "id": 10704,
+  "name": "Word from the Docks",
+  "region": "Lith Harbor",
+  "area": 11,
+  "npc_id": 115,
+  "level_min": 37,
+  "chain": "Word from the Docks",
+  "next_quest_id": 10705,
+  "requirements": [
+   {
+    "type": "item",
+    "id": 4031160,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 5117
+   },
+   {
+    "type": "money",
+    "value": 819
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2022003,
+    "count": 10
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031160,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10705,
+  "name": "Two Stalls, One Beach",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 805,
+  "level_min": 37,
+  "chain": "Florina Food Fight",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10704,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4000037,
+    "count": 20
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 7310
+   },
+   {
+    "type": "money",
+    "value": 1170
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020005,
+    "count": 20
+   }
+  ]
+ },
+ {
+  "id": 10706,
+  "name": "A Taste of Rivalry",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 804,
+  "level_min": 37,
+  "chain": "Florina Food Fight",
+  "next_quest_id": 10707,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10705,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031162,
+    "count": 1
+   },
+   {
+    "type": "item",
+    "id": 4031161,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 5117
+   },
+   {
+    "type": "money",
+    "value": 819
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020009,
+    "count": 20
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031162,
+    "count": 1
+   },
+   {
+    "type": "item",
+    "id": 4031161,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10707,
+  "name": "One Teacher, Two Stalls",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 106,
+  "level_min": 37,
+  "chain": "Florina Food Fight",
+  "next_quest_id": 10708,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10706,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031163,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 5117
+   },
+   {
+    "type": "money",
+    "value": 819
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020003,
+    "count": 10
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 4031163,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10708,
+  "name": "The Florina Cook-Off",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 806,
+  "level_min": 37,
+  "chain": "Florina Food Fight",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10707,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4000040,
+    "count": 50
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 7310
+   },
+   {
+    "type": "money",
+    "value": 1170
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2022002,
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": 10709,
+  "name": "Sacrifice to King Clang",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 802,
+  "level_min": 49,
+  "chain": "Defeat King Clang!",
+  "next_quest_id": 10710,
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 12300
+   },
+   {
+    "type": "money",
+    "value": 1535
+   }
+  ]
+ },
+ {
+  "id": 10710,
+  "name": "A brave warrior to defeat King Clang appears!",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 802,
+  "level_min": 49,
+  "chain": "Defeat King Clang!",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10709,
+    "state": 2
+   },
+   {
+    "type": "quest",
+    "id": 10711,
+    "state": 2
+   },
+   {
+    "type": "quest",
+    "id": 10712,
+    "state": 2
+   },
+   {
+    "type": "quest",
+    "id": 10713,
+    "state": 2
+   },
+   {
+    "type": "mob",
+    "id": 700009,
+    "count": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 12300
+   },
+   {
+    "type": "money",
+    "value": 1535
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2040319,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 10711,
+  "name": "Helping Riel",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 802,
+  "level_min": 49,
+  "chain": "Helping Riel",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10709,
+    "state": 1
+   },
+   {
+    "type": "mob",
+    "id": 44,
+    "count": 50
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 12300
+   },
+   {
+    "type": "money",
+    "value": 1535
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020000,
+    "count": 25
+   }
+  ]
+ },
+ {
+  "id": 10712,
+  "name": "Helping Roel",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 803,
+  "level_min": 49,
+  "chain": "Helping Roel",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10709,
+    "state": 1
+   },
+   {
+    "type": "mob",
+    "id": 36,
+    "count": 50
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 12300
+   },
+   {
+    "type": "money",
+    "value": 1535
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020002,
+    "count": 25
+   }
+  ]
+ },
+ {
+  "id": 10713,
+  "name": "Helping Rael",
+  "region": "Florina Beach",
+  "area": 18,
+  "npc_id": 804,
+  "level_min": 49,
+  "chain": "Helping Rael",
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 10709,
+    "state": 1
+   },
+   {
+    "type": "mob",
+    "id": 41,
+    "count": 50
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 12300
+   },
+   {
+    "type": "money",
+    "value": 1535
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2020003,
+    "count": 25
+   }
+  ]
+ },
+ {
   "id": 10800,
   "name": "Bad for Business",
+  "region": "Ant Tunnel",
   "area": 23,
   "npc_id": 617,
   "level_min": 26,
@@ -8802,6 +9993,7 @@
  {
   "id": 10801,
   "name": "Notes on the Board",
+  "region": "Ant Tunnel",
   "area": 23,
   "npc_id": 617,
   "level_min": 24,
@@ -8834,6 +10026,7 @@
  {
   "id": 10802,
   "name": "The Glowing Charms",
+  "region": "Ant Tunnel",
   "area": 23,
   "npc_id": 617,
   "level_min": 24,
@@ -8871,6 +10064,7 @@
  {
   "id": 10803,
   "name": "The Last Note",
+  "region": "Ant Tunnel",
   "area": 23,
   "npc_id": 617,
   "level_min": 24,
@@ -9531,6 +10725,201 @@
     "count": 30
    }
   ]
+ },
+ {
+  "id": 500018,
+  "name": "[Event] Welcome to Happyville!",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900017,
+  "level_min": 10
+ },
+ {
+  "id": 500019,
+  "name": "[Event] Decorating the Christmas Tree",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900021,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   }
+  ]
+ },
+ {
+  "id": 500020,
+  "name": "[Event] In preparation for the Party",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900017,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 2120000,
+    "count": 10
+   }
+  ],
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 188
+   }
+  ]
+ },
+ {
+  "id": 500021,
+  "name": "[Event] Find the Lost Rudolph",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900025,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031251,
+    "count": 1
+   }
+  ],
+  "start_items": [
+   {
+    "type": "item",
+    "id": 2270000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 500022,
+  "name": "[Event] Torr's Antlers",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900020,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031252,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": 500023,
+  "name": "[Event] Tasty Snowball from Happyville",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900025,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031253,
+    "count": 30
+   }
+  ]
+ },
+ {
+  "id": 500024,
+  "name": "[Event] Tasty Snowball from Happyville",
+  "region": "Event",
+  "area": 99,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   }
+  ]
+ },
+ {
+  "id": 500025,
+  "name": "[Event] A Gift From Cliff",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900025,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   }
+  ]
+ },
+ {
+  "id": 500026,
+  "name": "[Event] Maple Claws' Gift Box",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900029,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500018,
+    "state": 2
+   },
+   {
+    "type": "item",
+    "id": 4031256,
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": 500028,
+  "name": "[Event] Winter Box",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 900028,
+  "level_min": 10
+ },
+ {
+  "id": 500029,
+  "name": "[Event] Winter Box",
+  "region": "Event",
+  "area": 99,
+  "level_min": 10,
+  "requirements": [
+   {
+    "type": "quest",
+    "id": 500028,
+    "state": 2
+   }
+  ]
+ },
+ {
+  "id": 500030,
+  "name": "[Event] New Year's Celebration",
+  "region": "Event",
+  "area": 99,
+  "npc_id": 9010000,
+  "level_min": 10
  },
  {
   "id": 506000,
@@ -15030,6 +16419,30 @@
     "type": "item",
     "id": 4031090,
     "count": 1
+   }
+  ]
+ },
+ {
+  "id": 80031,
+  "name": "A Summons from Guild Headquarters",
+  "region": "Victoria Island",
+  "area": 10,
+  "npc_id": 101,
+  "level_min": 25,
+  "rewards": [
+   {
+    "type": "exp",
+    "value": 2142
+   },
+   {
+    "type": "money",
+    "value": 562
+   },
+   {
+    "type": "item",
+    "guaranteed": true,
+    "id": 2030000,
+    "count": 5
    }
   ]
  }

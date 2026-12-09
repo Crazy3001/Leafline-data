@@ -2042,6 +2042,52 @@
  {
   "discipline": "Weaponcrafting",
   "discipline_skill_id": 92010000,
+  "output_item_id": 1312005,
+  "output_count": 1,
+  "req_skill_level": 6,
+  "craft_exp": 120,
+  "meso_cost": 5500,
+  "ingredients": [
+   {
+    "item_id": 4010101,
+    "count": 3
+   },
+   {
+    "item_id": 4020100,
+    "count": 3
+   },
+   {
+    "item_id": 4003000,
+    "count": 18
+   }
+  ]
+ },
+ {
+  "discipline": "Weaponcrafting",
+  "discipline_skill_id": 92010000,
+  "output_item_id": 1322013,
+  "output_count": 1,
+  "req_skill_level": 6,
+  "craft_exp": 120,
+  "meso_cost": 5500,
+  "ingredients": [
+   {
+    "item_id": 4010101,
+    "count": 3
+   },
+   {
+    "item_id": 4010100,
+    "count": 3
+   },
+   {
+    "item_id": 4003000,
+    "count": 18
+   }
+  ]
+ },
+ {
+  "discipline": "Weaponcrafting",
+  "discipline_skill_id": 92010000,
   "output_item_id": 1472008,
   "output_count": 1,
   "req_skill_level": 6,
@@ -2281,6 +2327,52 @@
    {
     "item_id": 4010102,
     "count": 2
+   },
+   {
+    "item_id": 4003000,
+    "count": 24
+   }
+  ]
+ },
+ {
+  "discipline": "Weaponcrafting",
+  "discipline_skill_id": 92010000,
+  "output_item_id": 1312007,
+  "output_count": 1,
+  "req_skill_level": 8,
+  "craft_exp": 160,
+  "meso_cost": 7500,
+  "ingredients": [
+   {
+    "item_id": 4010101,
+    "count": 6
+   },
+   {
+    "item_id": 4010102,
+    "count": 3
+   },
+   {
+    "item_id": 4003000,
+    "count": 24
+   }
+  ]
+ },
+ {
+  "discipline": "Weaponcrafting",
+  "discipline_skill_id": 92010000,
+  "output_item_id": 1322016,
+  "output_count": 1,
+  "req_skill_level": 8,
+  "craft_exp": 160,
+  "meso_cost": 7500,
+  "ingredients": [
+   {
+    "item_id": 4010101,
+    "count": 6
+   },
+   {
+    "item_id": 4010100,
+    "count": 3
    },
    {
     "item_id": 4003000,

@@ -4,8 +4,8 @@
  "source": {
   "wz_version": 779,
   "files": {
-   "Quest/QuestData/QuestData_000.wz": "bc9b875d41786133780dcf53bef7c3046a75c6a9781019f4c79070dd447903ce",
-   "String/String_000.wz": "697ea3472124b4a8b9fe685d589be92413d6530928d4e83d5d9fa121f4850ebe"
+   "Quest/QuestData/QuestData_000.wz": "73e0a18c8a8b147e082b5aab8a8d613e2e8946106d931de58206f97271d0b42c",
+   "String/String_000.wz": "0015721a61d8b32e55a58f520e640cfeae5ef771aab3ccc93562c7664cc09c24"
   }
  },
  "npcs": [
@@ -51,7 +51,7 @@
   },
   {
    "id": 114,
-   "role": "Guild Mark Artist"
+   "role": "Guild Emblem Artist"
   },
   {
    "id": 208,
@@ -148,6 +148,10 @@
   {
    "id": 239,
    "role": "Storage"
+  },
+  {
+   "id": 240,
+   "role": "Parade Organizer"
   },
   {
    "id": 303,
@@ -292,6 +296,10 @@
   {
    "id": 511,
    "role": "Warrior Instructor"
+  },
+  {
+   "id": 518,
+   "role": "Weapon Expert"
   },
   {
    "id": 602,
@@ -496,6 +504,10 @@
   {
    "id": 900027,
    "role": "Pie Advocate - Thanksgiving"
+  },
+  {
+   "id": 900030,
+   "role": "Special Goods - New Year"
   },
   {
    "id": 9090000,

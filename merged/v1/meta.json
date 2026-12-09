@@ -1,54 +1,54 @@
 {
  "schema_version": 1,
  "game": "MapleStory Classic World",
- "client_build": "client a449104387d67d78 + osms 697c569e0500f56b",
- "data_updated_at": "2026-12-09T19:10:43Z",
- "based_on": {
-  "osms_data_updated_at": "2026-11-24T19:06:14Z",
-  "client_extracted_at": "2026-12-09T19:10:43Z"
- },
+ "client_build": "02576acaad3c1500e01ac72bb0418b0f2f822b36",
+ "data_updated_at": "2026-12-09T19:02:58Z",
  "files": {
   "maps.json": {
-   "sha256": "8dea4141b5c14635ca9635dcdf7e8a82d713af964fe52e43887944de0b267548",
-   "bytes": 604007,
+   "sha256": "596e1953f1c42bd7cccf2d02f884da71c23d076de7a9a4f28e1ce2cb76e95820",
+   "bytes": 592820,
    "records": 396,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "monsters.json": {
-   "sha256": "731906e44a7b1174cac7a1abaa4d7091cd3c907d2fb5cced36475eafaea45f5f",
-   "bytes": 136493,
-   "records": 128,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "sha256": "77a8a32d484b0db1b3ac1369fddd869fb0c66ae6360c7223358425005897945e",
+   "bytes": 144495,
+   "records": 135,
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "npcs.json": {
-   "sha256": "d7796b9466fe1b7f27e6101a6cfbcc682dbf968a21109753abf2ed4d132ce18c",
-   "bytes": 33610,
-   "records": 318,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "sha256": "7fa9c340e8a1133eb26f0f7208c56b5374f508ed5de13ab72e420de2865670ad",
+   "bytes": 34875,
+   "records": 319,
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "quests.json": {
-   "sha256": "fcb1d83bf9cb2bac2e1834eda7e973b986de0e14c84564e65f47613245eaaab9",
-   "bytes": 383661,
+   "sha256": "95b01a4e2dcf9e56a4da44c4b21731e5d0ad4a190378042cdf8e69696c98622a",
+   "bytes": 400949,
    "records": 433,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "skills.json": {
-   "sha256": "95e546eaadbae3df2b1b6d28bce0e5dcc3850e6dceee2c92cf106e2a6c18cf97",
-   "bytes": 287218,
+   "sha256": "d97a55f58dd41a055f6cd0775e6c46e0152918f5648ddcf785859d7f52c00396",
+   "bytes": 286974,
    "records": 99,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "items.json": {
-   "sha256": "0e6b2ed8ab9d9da27c4467df1f7484d82152b4314cdeea043863791899c0ab3a",
-   "bytes": 762669,
+   "sha256": "d4c60f2bc88f452427f7ac04c668e8bd8e91d4e317050a718114a755b9fbd059",
+   "bytes": 775778,
    "records": 2451,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "updated_at": "2026-12-09T19:02:58Z"
   },
   "recipes.json": {
-   "sha256": "58feaafc8e86f59c8ac79f6bc9fc0ff841c14d1aac7a0ee6bc46d32568ca7e76",
+   "sha256": "1a7a995ee302b38ceb2a562712b925be799873b5d41b4b41c1034564df96021e",
    "bytes": 101587,
    "records": 380,
-   "updated_at": "2026-12-09T19:10:43Z"
+   "updated_at": "2026-12-09T19:02:58Z"
   }
+ },
+ "based_on": {
+  "osms_data_updated_at": "2026-12-09T19:02:58Z",
+  "client_extracted_at": "2026-12-09T19:10:43Z"
  }
 }

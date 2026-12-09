@@ -14,7 +14,7 @@ doesn't list yet are written too, so their layouts are ready when OSMS adds them
 
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -78,7 +78,40 @@ def layout(img: dict) -> dict:
         "ropes": sum(1 for r in ropes if not r.get("l")),
         "ladders": sum(1 for r in ropes if r.get("l")),
         "_portals": len(portals),
+        "_points": points(img),
     }
+
+
+def points(img: dict) -> dict:
+    """Portals by name, and NPCs and spawns by id and order, at their game-pixel spots: matched to
+    OSMS's own to find where its picture sits."""
+    out = {}
+    for v in (img.get("portal") or {}).values():
+        if isinstance(v, dict) and v.get("pn") and "x" in v:
+            out[("p", v["pn"])] = (v["x"], v["y"])
+    seen = defaultdict(int)
+    for v in (img.get("life") or {}).values():
+        if isinstance(v, dict) and v.get("type") in ("n", "m") and str(v.get("id", "")).isdigit():
+            key = (v["type"], int(v["id"]))
+            out[(*key, seen[key])] = (v["x"], v.get("cy", v.get("y")))
+            seen[key] += 1
+    return out
+
+
+def osms_offset(mine: dict, theirs: dict):
+    """How far OSMS's map picture is moved from game pixels: picture pixel = game pixel + offset,
+    agreed on by most of the points both have. None when too few agree."""
+    pts = {("p", p["name"]): (p["x"], p["y"]) for p in theirs.get("portals") or [] if "x" in p}
+    for kind, field, rows in (("n", "npc_id", theirs.get("npcs")), ("m", "mob_id", theirs.get("mobs"))):
+        seen = defaultdict(int)
+        for r in rows or []:
+            pts[(kind, r[field], seen[r[field]])] = (r["x"], r["y"])
+            seen[r[field]] += 1
+    votes = Counter((x - mine[k][0], y - mine[k][1]) for k, (x, y) in pts.items() if k in mine)
+    if not votes:
+        return None
+    (dx, dy), n = votes.most_common(1)[0]
+    return {"x": dx, "y": dy} if n >= 2 and n * 2 > sum(votes.values()) else None
 
 
 def main() -> int:
@@ -109,19 +142,25 @@ def main() -> int:
         o_portals = sum(1 for x in theirs.get("portals") or [] if x.get("dest_map_id") not in (None, NO_MAP))
         if (m["spawn_points"], m["_portals"]) != (o_spawns, o_portals):
             differ.append(f"{mid} {theirs['name']}: spawns {o_spawns}->{m['spawn_points']}, portals {o_portals}->{m['_portals']}")
-    for m in maps.values():
+    unplaced = []
+    for mid, m in maps.items():
         del m["_portals"]
+        mine = m.pop("_points")
+        m["osms_picture"] = osms_offset(mine, osms[mid]) if mid in osms else None
+        if mid in osms and m["osms_picture"] is None:
+            unplaced.append(mid)
 
     missing = sorted(set(osms) - set(maps))
     out = [{"id": mid, **m} for mid, m in sorted(maps.items())]
     about = ("Map layout numbers from the MapleStory Classic client, keyed by the map id OSMS uses. width and "
-             "height are the map's camera bounds in pixels; minimap is the frame the minimap picture covers, in the same pixels (null when the map has no minimap); walkable is the summed horizontal length of every "
+             "height are the map's camera bounds in pixels; minimap is the frame the minimap picture covers, in the same pixels (null when the map has no minimap); osms_picture is how far OSMS's map picture is moved from those pixels (picture pixel = game pixel + offset, from points both list; null when they don't agree); walkable is the summed horizontal length of every "
              "floor; platforms counts connected floor pieces; spawn_platforms how many of them monsters spawn on. "
              "Game data is Nexon's.")
     write(ROOT / "client" / "maps.json", {"schema": 1, "about": about, "source": {"files": files}, "maps": out})
     new = sorted(set(maps) - set(osms))
     print(f"{len(maps) - len(new)} of {len(osms)} OSMS maps -> client/maps.json; not in the client files read: {missing}")
     print(f"{len(new)} maps in the client that OSMS doesn't list yet, written too: {new}")
+    print(f"{len(unplaced)} OSMS maps whose picture couldn't be placed: {unplaced}")
     print(f"{len(differ)} maps differ from OSMS in spawn points or portals:")
     for line in differ[:40]:
         print("  " + line)
